@@ -28,6 +28,10 @@ def render(lang):
         cls = "feature" if featured else "film-card"
         copy_cls = "feature-copy" if featured else "card-copy"
         stamp = (t["latest"] + " · " if featured else "") + esc(film["stamp"])
+        manga_link = ""
+        if fid == "only-you" and any(b["id"] == "book-01" and b.get("noteEditions", {}).get("sample") for b in CATALOG["books"]):
+            label = "舞台を降りた保護担当を、漫画で読む" if lang == "ja" else "Meet Guardian offstage in the manga (Japanese)"
+            manga_link = f'    <p class="media-foot"><a href="#book-01">{label} <span aria-hidden="true">↓</span></a></p>\n'
         return f"""<article class="{cls}" id="film-{esc(fid)}">
   <div class="media-box"><video controls playsinline preload="none" poster="{assets(fid + '.jpg')}" {"loading='lazy'" if not featured else ""} aria-labelledby="title-{esc(fid)}">
       <source src="{assets(fid + '.mp4')}" type="video/mp4">
@@ -36,7 +40,7 @@ def render(lang):
   <div class="{copy_cls}"><p class="stamp">{stamp}</p>
     <h3 id="title-{esc(fid)}">{title}</h3><p>{description}</p>
     <p class="media-foot"><a href="{assets(fid + '.mp4')}">{t['open']} <span aria-hidden="true">↗</span></a></p>
-  </div>
+{manga_link}  </div>
 </article>"""
     def book_card(book):
         name, description = map(esc, book[lang])
