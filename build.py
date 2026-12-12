@@ -1,0 +1,132 @@
+"""Build both static editions from the same catalog. Python standard library only."""
+import html
+import json
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+CATALOG = json.loads((HERE / "catalog.json").read_text(encoding="utf-8"))
+SITE = CATALOG["site"]
+SECTIONS = ("home", "music", "books", "note", "about", "social")
+
+def render(lang):
+    t = {key: html.escape(val, quote=True) for key, val in CATALOG["ui"][lang].items()}
+    prefix = "../" if lang == "en" else ""
+    base = SITE + ("en/" if lang == "en" else "")
+    alternate = "../" if lang == "en" else "en/"
+    other = "ja" if lang == "en" else "en"
+    other_label = "日本語" if other == "ja" else "English"
+    current_label = "EN" if lang == "en" else "JP"
+    def esc(val):
+        return html.escape(val, quote=True)
+    def assets(name):
+        return esc(prefix + "assets/" + name)
+    def film_card(film, featured=False):
+        fid = film["id"]
+        title, description = map(esc, film[lang])
+        cls = "feature" if featured else "film-card"
+        copy_cls = "feature-copy" if featured else "card-copy"
+        stamp = (t["latest"] + " · " if featured else "") + esc(film["stamp"])
+        return f"""<article class="{cls}" id="film-{esc(fid)}">
+  <div class="media-box"><video controls playsinline preload="none" poster="{assets(fid + '.jpg')}" aria-labelledby="title-{esc(fid)}">
+      <source src="{assets(fid + '.mp4')}" type="video/mp4">
+      <a href="{assets(fid + '.mp4')}">{t['open']}</a>
+  </video></div>
+  <div class="{copy_cls}"><p class="stamp">{stamp}</p>
+    <h3 id="title-{esc(fid)}">{title}</h3><p>{description}</p>
+    <p class="media-foot"><a href="{assets(fid + '.mp4')}">{t['open']} <span aria-hidden="true">↗</span></a></p>
+  </div>
+</article>"""
+    def book_card(book):
+        name, description = map(esc, book[lang])
+        return f"""<article class="book-card"><div class="cover-wrap">
+    <img src="{assets(book['id'] + '.jpg')}" alt="" loading="lazy" decoding="async"></div>
+  <div class="card-copy"><p class="stamp">MANGA / VOL. {esc(book['number'])}</p><h3>{name}</h3><p>{description}</p>
+    <a class="btn" href="{esc(book['url'])}" aria-label="{t['kindle']} · {name}">{t['kindle']} <span aria-hidden="true">↗</span></a>
+  </div></article>"""
+    def note_card(note):
+        name, description = map(esc, note[lang])
+        return f"""<article class="post"><p class="stamp">{t[note['kind']]}</p><h3>{name}</h3><p>{description}</p>
+  <a href="{esc(note['url'])}" aria-label="{t['onNote']} · {name}">{t['onNote']} <span aria-hidden="true">↗</span></a></article>"""
+    def heading(index, name, desc):
+        return f"""<div class="section-heading"><div><p class="eyebrow">/{index}</p><h2 id="{name.lower()}-title">{name}</h2></div><p class="lede">{desc}</p></div>"""
+    menu = "".join(f'<a href="#{sec}">{sec.upper()}</a>' for sec in SECTIONS)
+    leader, *archive = CATALOG["films"]
+    doc = f"""<!doctype html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0b10">
+<title>GUARDIAN｜保護担当 Official</title>
+<meta name="description" content="{t['desc']}">
+<link rel="canonical" href="{base}">
+<link rel="alternate" hreflang="ja" href="{SITE}">
+<link rel="alternate" hreflang="en" href="{SITE}en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GUARDIAN｜保護担当 Official">
+<meta property="og:description" content="{t['desc']}">
+<meta property="og:url" content="{base}">
+<meta property="og:image" content="{SITE}assets/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{assets('signal.svg')}" type="image/svg+xml">
+<link rel="stylesheet" href="{prefix}style.css">
+<script src="{prefix}site.js" defer></script>
+</head>
+<body id="home">
+<a class="skip" href="#main">{t['skip']}</a>
+<header class="site-header"><div class="shell header-inner">
+  <a class="wordmark" href="#home" aria-label="GUARDIAN HOME"><span class="signal" aria-hidden="true"></span>GUARDIAN</a>
+  <nav class="menu" aria-label="{'サイト内メニュー' if lang == 'ja' else 'Site sections'}">{menu}</nav>
+  <div class="langs"><span aria-current="page">{current_label}</span><a data-language href="{alternate}" hreflang="{other}" lang="{other}">{other_label}</a></div>
+</div></header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <img class="hero-art" src="{assets('hero.jpg')}" alt="{t['alt']}" width="910" height="512" fetchpriority="high">
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="shell hero-inner"><p class="eyebrow">AI ARTIST / OFFICIAL</p>
+    <h1 id="hero-title">GUARDIAN</h1><p class="artist-ja" lang="ja">保護担当 Official</p>
+    <p class="tagline">{t['tag']}</p><p class="tagline-sub" lang="{t['subLang']}">{t['sub']}</p>
+    <div class="buttons"><a class="btn primary" href="#film-{esc(leader['id'])}"><span aria-hidden="true">▶</span> {t['watch']}</a>
+    <a class="btn secondary" href="#books">{t['read']}</a></div>
+  </div><span class="hero-index" aria-hidden="true">01 / ON STAGE</span>
+</section>
+<section class="section" id="music" aria-labelledby="music-title"><div class="shell">
+{heading('01', 'MUSIC', t['music'])}
+{film_card(leader, featured=True)}
+<div class="filmgrid">{''.join(map(film_card, archive))}</div>
+</div></section>
+<section class="section" id="books" aria-labelledby="books-title"><div class="shell">
+{heading('02', 'BOOKS', t['books'])}
+<div class="bookgrid">{''.join(map(book_card, CATALOG['books']))}</div>
+<p class="qualifier">{t['booksHint']}</p>
+</div></section>
+<section class="section" id="note" aria-labelledby="note-title"><div class="shell">
+{heading('03', 'NOTE', t['notes'])}
+<div class="note-grid">{''.join(map(note_card, CATALOG['notes']))}</div>
+<a class="btn note-home" href="https://note.com/wise_pony4168">{t['allNote']} <span aria-hidden="true">↗</span></a>
+</div></section>
+<section class="section" id="about" aria-labelledby="about-title"><div class="shell profile">
+<figure><img src="{assets('artist.jpg')}" alt="{t['aboutAlt']}" loading="lazy" decoding="async" width="910" height="512"></figure>
+<div><p class="eyebrow">/04 &nbsp; AI ARTIST PROFILE</p><h2 id="about-title">ABOUT</h2>
+<p class="text">{t['about1']}</p><p class="text">{t['about2']}</p>
+<a class="btn" href="https://kazutumu.github.io/mori-lab-site/{'#english' if lang == 'en' else '#guardian'}">{t['lab']} <span aria-hidden="true">↗</span></a></div>
+</div></section>
+<section class="section" id="social" aria-labelledby="social-title"><div class="shell">
+{heading('05','SOCIAL',t['social'])}
+<div class="social-links">
+  <a class="btn" href="https://x.com/ekunoo">X · @ekunoo <span aria-hidden="true">↗</span></a>
+  <a class="btn" href="https://www.linkedin.com/feed/update/urn:li:activity:7534085893838708736/">{t['li']} <span aria-hidden="true">↗</span></a>
+  <a class="btn" href="https://note.com/wise_pony4168">{t['note']} <span aria-hidden="true">↗</span></a>
+</div></div></section>
+</main>
+<footer class="site-footer"><div class="shell"><p>© Mori Research Lab · GUARDIAN</p><a href="#home">{t['top']} ↑</a></div></footer>
+</body>
+</html>"""
+    return doc + "\n"
+
+if __name__ == "__main__":
+    for lang, path in (("ja", HERE / "index.html"), ("en", HERE / "en/index.html")):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(render(lang), encoding="utf-8")
+

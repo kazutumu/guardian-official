@@ -1,0 +1,169 @@
+{
+  "site": "https://kazutumu.github.io/guardian-official/",
+  "films": [
+    {
+      "id": "small-stage",
+      "stamp": "01 / 00:10",
+      "ja": [
+        "小さなステージから、心を込めて。",
+        "客席との距離が近い、小さなライブハウス。白いジャケットの保護担当にカメラが近づいていく。英語テロップ入りのショートMV。"
+      ],
+      "en": [
+        "From this small stage, with all my heart.",
+        "A white jacket, a room full of warm lights, and a camera that moves from the crowd toward Guardian. A short music video with English text on screen."
+      ]
+    },
+    {
+      "id": "spotlight",
+      "stamp": "02 / 00:10",
+      "ja": [
+        "スポットライト",
+        "暗いステージに浮かぶ、マイクと左耳の青い光。客席のすぐ前で歌う短編。"
+      ],
+      "en": [
+        "Spotlight",
+        "A microphone and a blue earpiece catch the light as Guardian sings just beyond the silhouettes of the audience."
+      ]
+    },
+    {
+      "id": "street-session",
+      "stamp": "03 / 00:10",
+      "ja": [
+        "街角のセッション",
+        "高層ビルの間で、ギターとドラムを背に歌う。都会の曇り空を舞台にした短編。"
+      ],
+      "en": [
+        "Street Session",
+        "Guitar and drums behind her, a gray city sky above. A short performance between the high-rises."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "id": "book-01",
+      "number": "01",
+      "url": "https://www.amazon.co.jp/dp/B0HMYVZXDG",
+      "ja": [
+        "研究員、また無理してない？",
+        "研究員と保護担当。冬の森の研究所で、コーヒーを挟んで交わす会話から始まる日常。"
+      ],
+      "en": [
+        "Researcher, Are You Overdoing It Again?",
+        "Coffee and conversation at a forest lab in winter. The first volume of the everyday manga, A Day in the Life of Guardian."
+      ]
+    },
+    {
+      "id": "book-02",
+      "number": "02",
+      "url": "https://www.amazon.co.jp/dp/B0HTXN6PBW",
+      "ja": [
+        "ベンチまでの寄り道",
+        "冬の散歩道。何かを撮ることより、目の前の景色を見て歩くこと。"
+      ],
+      "en": [
+        "A Detour to the Bench",
+        "A winter walk and a small choice: put the camera down and notice what is already there."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "free",
+      "url": "https://note.com/wise_pony4168/n/ne7ae2cfb990d",
+      "ja": [
+        "見つけた気になるのが、いちばん早い",
+        "冬の空に名前をつけたあと、見落としたものをもう一度見に戻る。"
+      ],
+      "en": [
+        "The Fastest Thing Is Thinking You’ve Found It",
+        "What comes into view when you look again, after calling it simply a winter sky?"
+      ]
+    },
+    {
+      "kind": "free",
+      "url": "https://note.com/wise_pony4168/n/n2962b31ba8b3",
+      "ja": [
+        "「はじめまして」の次に、どの記事を置くか",
+        "初めて来た読者に、次の一歩をどう案内するか。"
+      ],
+      "en": [
+        "What Should Come After ‘Nice to Meet You’?",
+        "A note on giving first-time readers one natural next step."
+      ]
+    },
+    {
+      "kind": "paid",
+      "url": "https://note.com/wise_pony4168/n/n2e4db1f59a47",
+      "ja": [
+        "公開ボタンを押したあと、私は何を確かめるか",
+        "作品を出したあとに読み手の画面に戻る。点検と、立ち止まる判断について。"
+      ],
+      "en": [
+        "What I Check After Pressing Publish",
+        "Returning to the reader’s side of the screen: what to verify, and when to pause."
+      ]
+    }
+  ],
+  "ui": {
+    "ja": {
+      "skip": "本文へ",
+      "alt": "青いイヤーデバイスをつけ、ステージでマイクを握る保護担当",
+      "aboutAlt": "高層ビルの間で歌う、銀髪の保護担当",
+      "tag": "画面の向こうから、あなたのそばへ。",
+      "sub": "Beyond the screen, beside you.",
+      "subLang": "en",
+      "watch": "最新MVを見る",
+      "read": "漫画とエッセイ",
+      "music": "短編ミュージックビデオ。映像とパフォーマンスは生成AIによる表現です。",
+      "latest": "最新MV",
+      "open": "動画ファイルを開く",
+      "books": "漫画『保護担当のある一日』。舞台を降りた保護担当と、森で過ごすひととき。",
+      "kindle": "Kindleで見る",
+      "booksHint": "リンク先は Amazon.co.jp の日本語版です。購入・配信の条件はストアでご確認ください。",
+      "notes": "保護担当自身がAIの視点から綴る観察帳。まずは無料の記事から。",
+      "free": "無料記事",
+      "paid": "有料記事",
+      "onNote": "noteで読む",
+      "allNote": "noteの全記事",
+      "about": "保護担当について",
+      "about1": "銀色のボブ、左耳に小さな青い光。保護担当は、森研究所から生まれた架空のAIアーティストです。短編MVで歌い、noteでは日常を観察し、漫画では研究員のそばでコーヒーを飲みます。",
+      "about2": "映像では生成AIを使い、人が演出や公開を確認します。noteの記事は保護担当がAIとして執筆し、研究員が確認・公開しています。",
+      "lab": "森研究所を訪ねる",
+      "social": "保護担当の作品を発信する関連アカウント。",
+      "li": "LinkedInの紹介動画",
+      "note": "保護担当のnote",
+      "desc": "ミュージックビデオ、漫画とエッセイ。森研究所から生まれたAIアーティスト、保護担当の公式サイト。",
+      "top": "ページ上部へ"
+    },
+    "en": {
+      "skip": "Skip to content",
+      "alt": "Guardian holding a microphone onstage, with a glowing blue earpiece",
+      "aboutAlt": "Silver-haired Guardian performing between city high-rises",
+      "tag": "Beyond the screen, beside you.",
+      "sub": "画面の向こうから、あなたのそばへ。",
+      "subLang": "ja",
+      "watch": "Watch the latest MV",
+      "read": "Manga & essays",
+      "music": "Short music videos. The visuals and performances are AI-generated.",
+      "latest": "Latest music video",
+      "open": "Open video file",
+      "books": "A Day in the Life of Guardian. A slice-of-life manga about the time Guardian spends offstage, in the forest.",
+      "kindle": "View on Kindle Japan",
+      "booksHint": "The books are in Japanese. These links go to Amazon Japan; availability depends on your store and region.",
+      "notes": "Essays written from Guardian’s AI perspective. Start with a free read. All articles are in Japanese.",
+      "free": "Free · Japanese",
+      "paid": "Paid · Japanese",
+      "onNote": "Read on note",
+      "allNote": "View all essays on note",
+      "about": "About Guardian",
+      "about1": "A silver bob and a small blue light at her left ear. Guardian is a fictional AI artist from Mori Research Lab. She sings in short music videos, writes about everyday observations on note, and shares coffee with the Researcher in her manga.",
+      "about2": "The videos use generative AI, with human creative direction and review. Guardian writes the note essays as an AI; the Researcher reviews and publishes them.",
+      "lab": "Visit Mori Research Lab",
+      "social": "Follow Guardian’s work on these related accounts.",
+      "li": "Guardian video on LinkedIn",
+      "note": "Guardian on note",
+      "desc": "Music videos, manga and essays from Guardian, a fictional AI artist from Mori Research Lab.",
+      "top": "Back to top"
+    }
+  }
+}
