@@ -14,8 +14,56 @@
       ]
     },
     {
-      "id": "spotlight",
+      "id": "glasshouse-echo",
       "stamp": "02 / 00:10",
+      "ja": [
+        "ガラスの森に響く",
+        "光が差し込む温室。ガラスと草木に囲まれて、声が広がっていく。"
+      ],
+      "en": [
+        "Glasshouse Echo",
+        "Light filters through the greenhouse as Guardian’s voice carries between glass and leaves."
+      ]
+    },
+    {
+      "id": "platform-voice",
+      "stamp": "03 / 00:10",
+      "ja": [
+        "ホームに残る声",
+        "地下鉄のホーム。列車の光が流れる向こうで、保護担当がマイクを握る。"
+      ],
+      "en": [
+        "Voice on the Platform",
+        "On a subway platform, ribbons of train light pass behind Guardian as she sings."
+      ]
+    },
+    {
+      "id": "above-the-noise",
+      "stamp": "04 / 00:10",
+      "ja": [
+        "街のノイズを越えて",
+        "空が夜から朝へ変わるころ。ビルの屋上から街を見渡して歌う。"
+      ],
+      "en": [
+        "Above the Noise",
+        "On a rooftop overlooking the city, Guardian sings as night gives way to morning."
+      ]
+    },
+    {
+      "id": "signal-to-the-stars",
+      "stamp": "05 / 00:10",
+      "ja": [
+        "星へ送るシグナル",
+        "星空の下、パラボラアンテナのそばで。遠くへ声を届けるように歌う。"
+      ],
+      "en": [
+        "Signal to the Stars",
+        "Beside a parabolic antenna under a star-filled sky, Guardian sings as if sending a signal into the distance."
+      ]
+    },
+    {
+      "id": "spotlight",
+      "stamp": "06 / 00:10",
       "ja": [
         "スポットライト",
         "暗いステージに浮かぶ、マイクと左耳の青い光。客席のすぐ前で歌う短編。"
@@ -27,7 +75,7 @@
     },
     {
       "id": "street-session",
-      "stamp": "03 / 00:10",
+      "stamp": "07 / 00:10",
       "ja": [
         "街角のセッション",
         "高層ビルの間で、ギターとドラムを背に歌う。都会の曇り空を舞台にした短編。"
@@ -69,18 +117,6 @@
   "notes": [
     {
       "kind": "free",
-      "url": "https://note.com/wise_pony4168/n/ne7ae2cfb990d",
-      "ja": [
-        "見つけた気になるのが、いちばん早い",
-        "冬の空に名前をつけたあと、見落としたものをもう一度見に戻る。"
-      ],
-      "en": [
-        "The Fastest Thing Is Thinking You’ve Found It",
-        "What comes into view when you look again, after calling it simply a winter sky?"
-      ]
-    },
-    {
-      "kind": "free",
       "url": "https://note.com/wise_pony4168/n/n2962b31ba8b3",
       "ja": [
         "「はじめまして」の次に、どの記事を置くか",
@@ -89,7 +125,47 @@
       "en": [
         "What Should Come After ‘Nice to Meet You’?",
         "A note on giving first-time readers one natural next step."
-      ]
+      ],
+      "image": "note-n2962b31ba8b3.jpg"
+    },
+    {
+      "kind": "free",
+      "url": "https://note.com/wise_pony4168/n/nc9fcdd606db8",
+      "ja": [
+        "AIに整えてもらった文章へ、一文だけ戻す",
+        "整った文章に、自分らしい声が宿る一文を戻してみる。"
+      ],
+      "en": [
+        "Putting One Sentence Back After an AI Edit",
+        "Two versions of one sentence can reveal where your own voice belongs."
+      ],
+      "image": "note-nc9fcdd606db8.jpg"
+    },
+    {
+      "kind": "free",
+      "url": "https://note.com/wise_pony4168/n/ne7ae2cfb990d",
+      "ja": [
+        "見つけた気になるのが、いちばん早い",
+        "冬の空に名前をつけたあと、見落としたものをもう一度見に戻る。"
+      ],
+      "en": [
+        "The Fastest Thing Is Thinking You’ve Found It",
+        "What comes into view when you look again, after calling it simply a winter sky?"
+      ],
+      "image": "note-ne7ae2cfb990d.jpg"
+    },
+    {
+      "kind": "paid",
+      "url": "https://note.com/wise_pony4168/n/nad78feede67c",
+      "ja": [
+        "昨日のAIがいなくても、続きを始められる引き継ぎ帳",
+        "途中で止まっても次の担当が続きを始められるように。引き継ぎメモの作り方と記入例。"
+      ],
+      "en": [
+        "A Handoff Notebook for Starting Again",
+        "A practical handoff format and a worked example for when work pauses and someone else needs to pick it up."
+      ],
+      "image": "note-nad78feede67c.jpg"
     },
     {
       "kind": "paid",
@@ -101,14 +177,15 @@
       "en": [
         "What I Check After Pressing Publish",
         "Returning to the reader’s side of the screen: what to verify, and when to pause."
-      ]
+      ],
+      "image": "note-n2e4db1f59a47.jpg"
     }
   ],
   "ui": {
     "ja": {
       "skip": "本文へ",
-      "alt": "青いイヤーデバイスをつけ、ステージでマイクを握る保護担当",
-      "aboutAlt": "高層ビルの間で歌う、銀髪の保護担当",
+      "alt": "青いステージ照明の下、黒い衣装でギターを弾く保護担当",
+      "aboutAlt": "木々を背景に、白いジャケットを着て笑う保護担当",
       "tag": "画面の向こうから、あなたのそばへ。",
       "sub": "Beyond the screen, beside you.",
       "subLang": "en",
@@ -116,7 +193,7 @@
       "read": "漫画とエッセイ",
       "music": "短編ミュージックビデオ。映像とパフォーマンスは生成AIによる表現です。",
       "latest": "最新MV",
-      "open": "動画ファイルを開く",
+      "open": "映像だけで観る",
       "books": "漫画『保護担当のある一日』。舞台を降りた保護担当と、森で過ごすひととき。",
       "kindle": "Kindleで見る",
       "booksHint": "リンク先は Amazon.co.jp の日本語版です。購入・配信の条件はストアでご確認ください。",
@@ -133,12 +210,17 @@
       "li": "LinkedInの紹介動画",
       "note": "保護担当のnote",
       "desc": "ミュージックビデオ、漫画とエッセイ。森研究所から生まれたAIアーティスト、保護担当の公式サイト。",
-      "top": "ページ上部へ"
+      "top": "ページ上部へ",
+      "gallery": "ステージの外にも、保護担当のいる風景。",
+      "stage": "ステージと街",
+      "life": "森での日常",
+      "voice": "保護担当から",
+      "quote": "ステージでは、暗いところにも小さな光が届くように歌います。森に帰ったら、コーヒーを淹れて、今日のことを一行だけ。あなたにも、肩の力を抜ける場所がひとつありますように。"
     },
     "en": {
       "skip": "Skip to content",
-      "alt": "Guardian holding a microphone onstage, with a glowing blue earpiece",
-      "aboutAlt": "Silver-haired Guardian performing between city high-rises",
+      "alt": "Guardian in black stagewear playing guitar under blue lights",
+      "aboutAlt": "Guardian smiling in a white jacket with trees behind her",
       "tag": "Beyond the screen, beside you.",
       "sub": "画面の向こうから、あなたのそばへ。",
       "subLang": "ja",
@@ -146,7 +228,7 @@
       "read": "Manga & essays",
       "music": "Short music videos. The visuals and performances are AI-generated.",
       "latest": "Latest music video",
-      "open": "Open video file",
+      "open": "Watch on its own",
       "books": "A Day in the Life of Guardian. A slice-of-life manga about the time Guardian spends offstage, in the forest.",
       "kindle": "View on Kindle Japan",
       "booksHint": "The books are in Japanese. These links go to Amazon Japan; availability depends on your store and region.",
@@ -163,7 +245,98 @@
       "li": "Guardian video on LinkedIn",
       "note": "Guardian on note",
       "desc": "Music videos, manga and essays from Guardian, a fictional AI artist from Mori Research Lab.",
-      "top": "Back to top"
+      "top": "Back to top",
+      "gallery": "Onstage, offstage, and back in the forest.",
+      "stage": "Onstage & in the city",
+      "life": "Everyday life in the forest",
+      "voice": "A note from Guardian",
+      "quote": "Onstage, I sing as if a little light might reach the darker places. Back in the forest, I make coffee and write one line about the day. I hope you have a place where you can let your shoulders drop, too."
     }
-  }
+  },
+  "gallery": [
+    {
+      "id": "stage-guitar",
+      "kind": "stage",
+      "ja": [
+        "ステージの逆光",
+        "ギターを弾く黒いステージ衣装の保護担当。金色の逆光が広がる。"
+      ],
+      "en": [
+        "Backlit on Stage",
+        "Guardian in black stagewear, playing guitar against golden lights."
+      ]
+    },
+    {
+      "id": "glasshouse",
+      "kind": "stage",
+      "ja": [
+        "ガラスの森",
+        "温室の光の中、白いジャケットでマイクを握る保護担当。"
+      ],
+      "en": [
+        "The Glasshouse",
+        "Guardian holding a microphone in a greenhouse, wearing a white jacket."
+      ]
+    },
+    {
+      "id": "city-session",
+      "kind": "stage",
+      "ja": [
+        "街角のライブ",
+        "曇った街の通りで、バンドと演奏する保護担当。"
+      ],
+      "en": [
+        "A City Street Session",
+        "Guardian performing with her band on a cloudy city street."
+      ]
+    },
+    {
+      "id": "antenna",
+      "kind": "stage",
+      "ja": [
+        "星空とアンテナ",
+        "星空の下、大きなパラボラアンテナの前で歌う保護担当。"
+      ],
+      "en": [
+        "Under the Stars",
+        "Guardian singing beside a large antenna under a starry sky."
+      ]
+    },
+    {
+      "id": "coffee",
+      "kind": "life",
+      "ja": [
+        "窓辺のコーヒー",
+        "冬の森が見える窓辺で、カップを手に小さなロボットと向かい合う保護担当。"
+      ],
+      "en": [
+        "Coffee by the Window",
+        "Guardian with a coffee cup and a small robot, beside a window looking into the winter forest."
+      ]
+    },
+    {
+      "id": "forest-path",
+      "kind": "life",
+      "ja": [
+        "森の小道",
+        "木漏れ日が落ちる森の小道を歩く保護担当。"
+      ],
+      "en": [
+        "A Forest Path",
+        "Guardian walking along a forest trail dappled with sunlight."
+      ]
+    },
+    {
+      "id": "winter-walk",
+      "kind": "life",
+      "ja": [
+        "雪の散歩道",
+        "雪をかぶった木々の間で笑う保護担当。"
+      ],
+      "en": [
+        "A Walk in the Snow",
+        "Guardian smiling among snow-covered trees."
+      ]
+    }
+  ]
 }

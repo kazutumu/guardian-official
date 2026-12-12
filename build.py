@@ -6,7 +6,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 CATALOG = json.loads((HERE / "catalog.json").read_text(encoding="utf-8"))
 SITE = CATALOG["site"]
-SECTIONS = ("home", "music", "books", "note", "about", "social")
+SECTIONS = ("home", "music", "books", "note", "gallery", "about", "social")
 
 def render(lang):
     t = {key: html.escape(val, quote=True) for key, val in CATALOG["ui"][lang].items()}
@@ -27,7 +27,7 @@ def render(lang):
         copy_cls = "feature-copy" if featured else "card-copy"
         stamp = (t["latest"] + " · " if featured else "") + esc(film["stamp"])
         return f"""<article class="{cls}" id="film-{esc(fid)}">
-  <div class="media-box"><video controls playsinline preload="none" poster="{assets(fid + '.jpg')}" aria-labelledby="title-{esc(fid)}">
+  <div class="media-box"><video controls playsinline preload="none" poster="{assets(fid + '.jpg')}" {"loading='lazy'" if not featured else ""} aria-labelledby="title-{esc(fid)}">
       <source src="{assets(fid + '.mp4')}" type="video/mp4">
       <a href="{assets(fid + '.mp4')}">{t['open']}</a>
   </video></div>
@@ -45,12 +45,22 @@ def render(lang):
   </div></article>"""
     def note_card(note):
         name, description = map(esc, note[lang])
-        return f"""<article class="post"><p class="stamp">{t[note['kind']]}</p><h3>{name}</h3><p>{description}</p>
-  <a href="{esc(note['url'])}" aria-label="{t['onNote']} · {name}">{t['onNote']} <span aria-hidden="true">↗</span></a></article>"""
+        photo = f'<img class="note-cover" src="{assets(note["image"])}" alt="" loading="lazy" decoding="async" width="800" height="419">' if note.get("image") else ""
+        return f"""<article class="post">{photo}<div class="post-copy"><p class="stamp">{t[note['kind']]}</p><h3>{name}</h3><p>{description}</p>
+  <a href="{esc(note['url'])}" aria-label="{t['onNote']} · {name}">{t['onNote']} <span aria-hidden="true">↗</span></a></div></article>"""
+    def gallery_card(photo):
+        label, alt = map(esc, photo[lang])
+        return f"""<figure class="gallery-card"><img src="{assets('gallery-' + photo['id'] + '.jpg')}" alt="{alt}" loading="lazy" decoding="async" width="910" height="512">
+  <figcaption>{label}</figcaption></figure>"""
+    def gallery_group(kind):
+        items = [p for p in CATALOG['gallery'] if p['kind'] == kind]
+        return f"""<div class="gallery-group" aria-labelledby="gallery-{kind}"><h3 id="gallery-{kind}">{t[kind]}</h3>
+  <div class="gallery-grid">{''.join(map(gallery_card, items))}</div></div>"""
     def heading(index, name, desc):
         return f"""<div class="section-heading"><div><p class="eyebrow">/{index}</p><h2 id="{name.lower()}-title">{name}</h2></div><p class="lede">{desc}</p></div>"""
     menu = "".join(f'<a href="#{sec}">{sec.upper()}</a>' for sec in SECTIONS)
     leader, *archive = CATALOG["films"]
+    tagline = '<span>画面の向こうから、</span><wbr><span>あなたのそばへ。</span>' if lang == 'ja' else t['tag']
     doc = f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -70,7 +80,7 @@ def render(lang):
 <meta property="og:image" content="{SITE}assets/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{assets('signal.svg')}" type="image/svg+xml">
-<link rel="stylesheet" href="{prefix}style.css">
+<link rel="stylesheet" href="{prefix}style.css?v=2">
 <script src="{prefix}site.js" defer></script>
 </head>
 <body id="home">
@@ -86,7 +96,7 @@ def render(lang):
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="shell hero-inner"><p class="eyebrow">AI ARTIST / OFFICIAL</p>
     <h1 id="hero-title">GUARDIAN</h1><p class="artist-ja" lang="ja">保護担当 Official</p>
-    <p class="tagline">{t['tag']}</p><p class="tagline-sub" lang="{t['subLang']}">{t['sub']}</p>
+    <p class="tagline">{tagline}</p><p class="tagline-sub" lang="{t['subLang']}">{t['sub']}</p>
     <div class="buttons"><a class="btn primary" href="#film-{esc(leader['id'])}"><span aria-hidden="true">▶</span> {t['watch']}</a>
     <a class="btn secondary" href="#books">{t['read']}</a></div>
   </div><span class="hero-index" aria-hidden="true">01 / ON STAGE</span>
@@ -106,14 +116,20 @@ def render(lang):
 <div class="note-grid">{''.join(map(note_card, CATALOG['notes']))}</div>
 <a class="btn note-home" href="https://note.com/wise_pony4168">{t['allNote']} <span aria-hidden="true">↗</span></a>
 </div></section>
+<section class="section" id="gallery" aria-labelledby="gallery-title"><div class="shell">
+{heading('04','GALLERY',t['gallery'])}
+{gallery_group('stage')}
+{gallery_group('life')}
+</div></section>
 <section class="section" id="about" aria-labelledby="about-title"><div class="shell profile">
-<figure><img src="{assets('artist.jpg')}" alt="{t['aboutAlt']}" loading="lazy" decoding="async" width="910" height="512"></figure>
-<div><p class="eyebrow">/04 &nbsp; AI ARTIST PROFILE</p><h2 id="about-title">ABOUT</h2>
+<figure><img src="{assets('artist.jpg')}" alt="{t['aboutAlt']}" loading="lazy" decoding="async" width="708" height="615"></figure>
+<div><p class="eyebrow">/05 &nbsp; AI ARTIST PROFILE</p><h2 id="about-title">ABOUT</h2>
 <p class="text">{t['about1']}</p><p class="text">{t['about2']}</p>
+<figure class="artist-voice"><figcaption>{t['voice']}</figcaption><blockquote><p>{t['quote']}</p></blockquote></figure>
 <a class="btn" href="https://kazutumu.github.io/mori-lab-site/{'#english' if lang == 'en' else '#guardian'}">{t['lab']} <span aria-hidden="true">↗</span></a></div>
 </div></section>
 <section class="section" id="social" aria-labelledby="social-title"><div class="shell">
-{heading('05','SOCIAL',t['social'])}
+{heading('06','SOCIAL',t['social'])}
 <div class="social-links">
   <a class="btn" href="https://x.com/ekunoo">X · @ekunoo <span aria-hidden="true">↗</span></a>
   <a class="btn" href="https://www.linkedin.com/feed/update/urn:li:activity:7534085893838708736/">{t['li']} <span aria-hidden="true">↗</span></a>

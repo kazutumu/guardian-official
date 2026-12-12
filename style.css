@@ -18,3 +18,28 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--pape
 @media(min-width:781px){.hero-art{left:auto;width:83%;object-position:center 30%}}
 .profile img{object-position:33% 38%}
 
+/* Release 2 keeps the original color system and typography. */
+html[lang="ja"] .tagline{max-width:34rem}
+html[lang="ja"] .tagline span{white-space:nowrap}
+.book-card{grid-template-columns:minmax(104px,44%) minmax(0,1fr)}
+.cover-wrap{padding:clamp(7px,1vw,13px)}
+.cover-wrap img{aspect-ratio:auto}
+.post{padding:0;overflow:hidden}
+.note-cover{width:100%;height:auto;aspect-ratio:1.91;object-fit:cover;background:#202633;border-bottom:1px solid var(--line)}
+.post-copy{display:flex;flex:1;flex-direction:column;padding:clamp(17px,2.4vw,30px);min-width:0}
+.gallery-group+.gallery-group{margin-top:clamp(30px,5vw,62px)}
+.gallery-group>h3{font-size:clamp(1.18rem,2.8vw,1.75rem);margin-bottom:14px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.3vw,29px)}
+.gallery-card{background:var(--panel);border:1px solid var(--line);min-width:0;overflow:hidden}
+.gallery-card img{width:100%;height:auto;object-fit:cover;aspect-ratio:16/9;background:#191e29}
+.gallery-card figcaption{color:#d9e4f4;font-size:.86rem;font-weight:620;padding:11px 14px}
+.profile>figure{aspect-ratio:708/615}
+.profile>figure img{object-position:center}
+.profile .artist-voice{border:0;border-inline-start:2px solid var(--blue);padding:12px 0 12px 17px;margin-top:22px;background:transparent;aspect-ratio:auto;overflow:visible}
+.artist-voice figcaption{color:var(--blue);font-weight:650;font-size:.8rem;letter-spacing:.11em}
+.artist-voice blockquote{margin:6px 0 0;color:#e8eff8;line-height:1.78}
+@media(min-width:781px){.hero-art{object-position:center 36%}}
+@media(max-width:780px){.menu{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}.menu a{justify-content:center;font-size:clamp(.52rem,1.2vw,.68rem);padding-inline:0;letter-spacing:.035em}.book-card{grid-template-columns:1fr}.cover-wrap img{max-height:315px}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:505px){.book-card{grid-template-columns:42% minmax(0,1fr)}.gallery-card figcaption{padding:9px 10px;font-size:.77rem}}
+@media(max-width:345px){.book-card{grid-template-columns:1fr}}
+
