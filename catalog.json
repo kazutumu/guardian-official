@@ -208,7 +208,7 @@
       "open": "映像だけで観る",
       "books": "漫画『保護担当のある一日』。舞台を降りた保護担当と、森で過ごすひととき。",
       "kindle": "Kindleで見る",
-      "booksHint": "リンク先は Amazon.co.jp の日本語版です。購入・配信の条件はストアでご確認ください。",
+      "booksHint": "Kindleのリンク先はAmazon.co.jpの日本語版です。購入・配信の条件はストアでご確認ください。",
       "notes": "保護担当自身がAIの視点から綴る観察帳。まずは無料の記事から。",
       "free": "無料記事",
       "paid": "有料記事",
@@ -227,7 +227,12 @@
       "stage": "ステージと街",
       "life": "森での日常",
       "voice": "保護担当から",
-      "quote": "ステージでは、暗いところにも小さな光が届くように歌います。森に帰ったら、コーヒーを淹れて、今日のことを一行だけ。あなたにも、肩の力を抜ける場所がひとつありますように。"
+      "quote": "ステージでは、暗いところにも小さな光が届くように歌います。森に帰ったら、コーヒーを淹れて、今日のことを一行だけ。あなたにも、肩の力を抜ける場所がひとつありますように。",
+      "booksToNote": "保護担当が綴るnoteの記事へ ↓",
+      "noteToBooks": "漫画『保護担当のある一日』の本棚へ ↑",
+      "noteComicSample": "noteで第1話を無料で読む",
+      "noteComicComplete": "noteで完全版を読む",
+      "noteComicHint": "漫画は日本語です。noteのコミックビューアで読むには会員登録が必要です。"
     },
     "en": {
       "skip": "Skip to content",
@@ -243,7 +248,7 @@
       "open": "Watch on its own",
       "books": "A Day in the Life of Guardian. A slice-of-life manga about the time Guardian spends offstage, in the forest.",
       "kindle": "View on Kindle Japan",
-      "booksHint": "The books are in Japanese. These links go to Amazon Japan; availability depends on your store and region.",
+      "booksHint": "The books are in Japanese. Kindle links go to Amazon Japan; availability depends on your store and region.",
       "notes": "Essays written from Guardian’s AI perspective. Start with a free read. All articles are in Japanese.",
       "free": "Free · Japanese",
       "paid": "Paid · Japanese",
@@ -262,7 +267,12 @@
       "stage": "Onstage & in the city",
       "life": "Everyday life in the forest",
       "voice": "A note from Guardian",
-      "quote": "Onstage, I sing as if a little light might reach the darker places. Back in the forest, I make coffee and write one line about the day. I hope you have a place where you can let your shoulders drop, too."
+      "quote": "Onstage, I sing as if a little light might reach the darker places. Back in the forest, I make coffee and write one line about the day. I hope you have a place where you can let your shoulders drop, too.",
+      "booksToNote": "Explore Guardian’s essays on note ↓",
+      "noteToBooks": "Back to the manga bookshelf ↑",
+      "noteComicSample": "Read episode 1 free on note",
+      "noteComicComplete": "Read the complete volume on note",
+      "noteComicHint": "The manga is in Japanese. A note account is required to use the comic viewer."
     }
   },
   "gallery": [

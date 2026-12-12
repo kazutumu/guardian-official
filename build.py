@@ -2,6 +2,8 @@
 import html
 import json
 from pathlib import Path
+from urllib.parse import urlsplit
+import re
 
 HERE = Path(__file__).resolve().parent
 CATALOG = json.loads((HERE / "catalog.json").read_text(encoding="utf-8"))
@@ -38,10 +40,26 @@ def render(lang):
 </article>"""
     def book_card(book):
         name, description = map(esc, book[lang])
-        return f"""<article class="book-card"><div class="cover-wrap">
+        def channel_link(url, label, secondary=False):
+            cls = "btn secondary" if secondary else "btn"
+            return f'<a class="{cls}" href="{esc(url)}" aria-label="{label} · {name}">{label} <span aria-hidden="true">↗</span></a>'
+        links = [channel_link(book["url"], t["kindle"])]
+        note_links = []
+        for kind in ("sample", "complete"):
+            url = book.get("noteEditions", {}).get(kind)
+            if url is None:
+                continue
+            parsed = urlsplit(url)
+            if parsed.scheme != "https" or parsed.netloc != "note.com" or not re.fullmatch(r"/wise_pony4168/n/n[0-9a-f]+", parsed.path) or parsed.query or parsed.fragment:
+                raise ValueError(f"Expected a canonical public Guardian note article URL ({book['id']}, {kind})")
+            note_links.append(channel_link(url, t["noteComicSample" if kind == "sample" else "noteComicComplete"], True))
+        if note_links:
+            links = [*note_links, *links]
+        note_hint = f'<p class="qualifier">{t["noteComicHint"]}</p>' if note_links else ""
+        return f"""<article class="book-card" id="{esc(book['id'])}"><div class="cover-wrap">
     <img src="{assets(book['id'] + '.jpg')}" alt="" loading="lazy" decoding="async"></div>
   <div class="card-copy"><p class="stamp">MANGA / VOL. {esc(book['number'])}</p><h3>{name}</h3><p>{description}</p>
-    <a class="btn" href="{esc(book['url'])}" aria-label="{t['kindle']} · {name}">{t['kindle']} <span aria-hidden="true">↗</span></a>
+    {' '.join(links)}{note_hint}
   </div></article>"""
     def note_card(note):
         name, description = map(esc, note[lang])
@@ -110,11 +128,13 @@ def render(lang):
 {heading('02', 'BOOKS', t['books'])}
 <div class="bookgrid">{''.join(map(book_card, CATALOG['books']))}</div>
 <p class="qualifier">{t['booksHint']}</p>
+<p class="media-foot"><a href="#note">{t['booksToNote']}</a></p>
 </div></section>
 <section class="section" id="note" aria-labelledby="note-title"><div class="shell">
 {heading('03', 'NOTE', t['notes'])}
 <div class="note-grid">{''.join(map(note_card, CATALOG['notes']))}</div>
 <a class="btn note-home" href="https://note.com/wise_pony4168">{t['allNote']} <span aria-hidden="true">↗</span></a>
+<p class="media-foot"><a href="#books">{t['noteToBooks']}</a></p>
 </div></section>
 <section class="section" id="gallery" aria-labelledby="gallery-title"><div class="shell">
 {heading('04','GALLERY',t['gallery'])}
