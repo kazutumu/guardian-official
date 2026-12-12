@@ -110,7 +110,11 @@
       "en": [
         "Researcher, Are You Overdoing It Again?",
         "Coffee and conversation at a forest lab in winter. The first volume of the everyday manga, A Day in the Life of Guardian."
-      ]
+      ],
+      "noteEditions": {
+        "sample": "https://note.com/wise_pony4168/n/nb9e1cc883833",
+        "complete": "https://note.com/wise_pony4168/n/n68a56fb1b77b"
+      }
     },
     {
       "id": "book-02",
@@ -123,7 +127,8 @@
       "en": [
         "A Detour to the Bench",
         "A winter walk and a small choice: put the camera down and notice what is already there."
-      ]
+      ],
+      "cover": "book-02-winter.jpg"
     }
   ],
   "notes": [
