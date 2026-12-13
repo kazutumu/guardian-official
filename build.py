@@ -99,10 +99,10 @@ def render(lang):
 <meta property="og:title" content="GUARDIAN｜保護担当 Official">
 <meta property="og:description" content="{t['desc']}">
 <meta property="og:url" content="{base}">
-<meta property="og:image" content="{SITE}assets/hero.jpg">
+<meta property="og:image" content="{SITE}assets/hero-city.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{assets('signal.svg')}" type="image/svg+xml">
-<link rel="stylesheet" href="{prefix}style.css?v=2">
+<link rel="stylesheet" href="{prefix}style.css?v=3">
 <script src="{prefix}site.js" defer></script>
 </head>
 <body id="home">
@@ -114,14 +114,14 @@ def render(lang):
 </div></header>
 <main id="main">
 <section class="hero" aria-labelledby="hero-title">
-  <img class="hero-art" src="{assets('hero.jpg')}" alt="{t['alt']}" width="910" height="512" fetchpriority="high">
+  <img class="hero-art" src="{assets('hero-city.jpg')}" alt="{t['alt']}" width="1280" height="720" fetchpriority="high">
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="shell hero-inner"><p class="eyebrow">AI ARTIST / OFFICIAL</p>
     <h1 id="hero-title">GUARDIAN</h1><p class="artist-ja" lang="ja">保護担当 Official</p>
     <p class="tagline">{tagline}</p><p class="tagline-sub" lang="{t['subLang']}">{t['sub']}</p>
     <div class="buttons"><a class="btn primary" href="#film-{esc(leader['id'])}"><span aria-hidden="true">▶</span> {t['watch']}</a>
     <a class="btn secondary" href="#books">{t['read']}</a></div>
-  </div><span class="hero-index" aria-hidden="true">01 / ON STAGE</span>
+  </div><span class="hero-index" aria-hidden="true">01 / STREET STAGE</span>
 </section>
 <section class="section" id="music" aria-labelledby="music-title"><div class="shell">
 {heading('01', 'MUSIC', t['music'])}

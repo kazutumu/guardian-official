@@ -2,6 +2,18 @@
   "site": "https://kazutumu.github.io/guardian-official/",
   "films": [
     {
+      "id": "a-melody-for-tomorrow",
+      "stamp": "10 / 00:10",
+      "ja": [
+        "明日へのメロディー",
+        "ビルの谷間をステージに、保護担当がバンドと歌う。街を駆け抜ける10秒のロックMV。英語字幕付き。"
+      ],
+      "en": [
+        "A Melody for Tomorrow",
+        "Guardian and the band turn a city street into their stage. A 10-second rock video with English subtitles."
+      ]
+    },
+    {
       "id": "beyond-the-light",
       "stamp": "09 / 00:20",
       "ja": [
@@ -216,7 +228,7 @@
   "ui": {
     "ja": {
       "skip": "本文へ",
-      "alt": "青いステージ照明の下、黒い衣装でギターを弾く保護担当",
+      "alt": "街の真ん中で、マイクを手にこちらを見つめる保護担当",
       "aboutAlt": "木々を背景に、白いジャケットを着て笑う保護担当",
       "tag": "画面の向こうから、あなたのそばへ。",
       "sub": "Beyond the screen, beside you.",
@@ -256,7 +268,7 @@
     },
     "en": {
       "skip": "Skip to content",
-      "alt": "Guardian in black stagewear playing guitar under blue lights",
+      "alt": "Guardian looks toward the camera, microphone in hand, with her band behind her on a city street",
       "aboutAlt": "Guardian smiling in a white jacket with trees behind her",
       "tag": "Beyond the screen, beside you.",
       "sub": "画面の向こうから、あなたのそばへ。",

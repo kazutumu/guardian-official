@@ -43,3 +43,7 @@ html[lang="ja"] .tagline span{white-space:nowrap}
 @media(max-width:505px){.book-card{grid-template-columns:42% minmax(0,1fr)}.gallery-card figcaption{padding:9px 10px;font-size:.77rem}}
 @media(max-width:345px){.book-card{grid-template-columns:1fr}}
 
+
+/* Keep Guardian's eyes visible while the city shot crops on phones. */
+@media(max-width:780px){.hero-art{object-position:57% 30%}}
+@media(min-width:781px){.hero-art{object-position:50% 27%}}
