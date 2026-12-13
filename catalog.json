@@ -2,6 +2,18 @@
   "site": "https://kazutumu.github.io/guardian-official/",
   "films": [
     {
+      "id": "beyond-the-light",
+      "stamp": "09 / 00:20",
+      "ja": [
+        "光の向こうへ",
+        "紫の照明が揺れるステージで、保護担当がバンドの音に声を重ねる。20秒のロックMV、英語字幕付き。"
+      ],
+      "en": [
+        "Beyond the Light",
+        "Under violet stage lights, Guardian raises her voice over the band. A 20-second rock video with English subtitles."
+      ]
+    },
+    {
       "id": "only-you",
       "stamp": "01 / 00:10",
       "ja": [
