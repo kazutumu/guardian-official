@@ -169,6 +169,32 @@
         "A winter walk and a small choice: put the camera down and notice what is already there."
       ],
       "cover": "book-02-winter.jpg"
+    },
+    {
+      "id": "book-03",
+      "number": "03",
+      "url": "https://www.amazon.co.jp/dp/B0HVX59ZGV",
+      "ja": [
+        "窓を開ける理由",
+        "雪の朝、窓を開ける保護担当。冬の研究所で過ごす、何気ない日々を描いた第3巻。"
+      ],
+      "en": [
+        "Why Open the Window?",
+        "On a snowy morning, Guardian opens the window. Volume 3 follows quiet days at the lab in winter."
+      ]
+    },
+    {
+      "id": "book-04",
+      "number": "04",
+      "url": "https://www.amazon.co.jp/dp/B0HVX85Z5D",
+      "ja": [
+        "贈り物です",
+        "春の花屋で選んだ淡いピンクのラナンキュラス。保護担当は、その一輪を誰に贈るのでしょう。"
+      ],
+      "en": [
+        "It’s a Gift",
+        "At a spring flower shop, Guardian chooses a pale pink ranunculus. Who will she give it to?"
+      ]
     }
   ],
   "notes": [
