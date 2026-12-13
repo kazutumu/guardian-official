@@ -120,6 +120,9 @@
       "id": "book-02",
       "number": "02",
       "url": "https://www.amazon.co.jp/dp/B0HTXN6PBW",
+      "noteEditions": {
+        "complete": "https://note.com/wise_pony4168/n/n52735d0a070b"
+      },
       "ja": [
         "ベンチまでの寄り道",
         "冬の散歩道。何かを撮ることより、目の前の景色を見て歩くこと。"
