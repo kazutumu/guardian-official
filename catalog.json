@@ -3,6 +3,7 @@
   "films": [
     {
       "id": "a-melody-for-tomorrow",
+      "extended": "a-melody-for-tomorrow-long",
       "stamp": "10 / 00:10",
       "ja": [
         "明日へのメロディー",
@@ -11,6 +12,18 @@
       "en": [
         "A Melody for Tomorrow",
         "Guardian and the band turn a city street into their stage. A 10-second rock video with English subtitles."
+      ]
+    },
+    {
+      "id": "a-melody-for-tomorrow-long",
+      "stamp": "10 / 00:20",
+      "ja": [
+        "明日へのメロディー（ロング版）",
+        "ストリートで歌う10秒版の続きを収めた20秒版。英語字幕付き。"
+      ],
+      "en": [
+        "A Melody for Tomorrow (Extended Cut)",
+        "The street performance continues in this 20-second cut with English subtitles."
       ]
     },
     {
