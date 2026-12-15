@@ -66,10 +66,16 @@ def render(lang):
         if note_links:
             links = [*note_links, *links]
         note_hint = f'<p class="qualifier">{t["noteComicHint"]}</p>' if note_links else ""
+        essay_link = ""
+        if essay := book.get("relatedEssay"):
+            parsed = urlsplit(essay["url"])
+            if parsed.scheme != "https" or parsed.netloc != "note.com" or not re.fullmatch(r"/wise_pony4168/n/n[0-9a-f]+", parsed.path) or parsed.query or parsed.fragment:
+                raise ValueError(f"Expected a canonical public Guardian essay URL ({book['id']})")
+            essay_link = f'<p class="media-foot"><a href="{esc(essay["url"])}">{esc(essay[lang])} <span aria-hidden="true">↗</span></a></p>'
         return f"""<article class="book-card" id="{esc(book['id'])}"><div class="cover-wrap">
     <img src="{assets(book.get('cover', book['id'] + '.jpg'))}" alt="" loading="lazy" decoding="async"></div>
   <div class="card-copy"><p class="stamp">MANGA / VOL. {esc(book['number'])}</p><h3>{name}</h3><p>{description}</p>
-    {' '.join(links)}{note_hint}
+    {' '.join(links)}{note_hint}{essay_link}
   </div></article>"""
     def note_card(note):
         name, description = map(esc, note[lang])
