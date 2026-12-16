@@ -55,3 +55,20 @@ html[lang="ja"] .tagline span{white-space:nowrap}
 .track-lyrics{margin-top:1.2rem;border-top:1px solid var(--line);max-width:650px}.track-card--illustrated:has(.track-lyrics[open]){align-items:start}.track-lyrics summary{color:var(--blue);cursor:pointer;padding-block:.7rem;min-height:44px}.track-lyrics .lyrics-note{color:var(--dim);font-size:.9rem;margin:0 0 1.2rem}.lyric-stanza{margin-bottom:1.1rem}.lyric-stanza h4{color:var(--blue);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 .25rem}.lyric-stanza p{margin:0;overflow-wrap:anywhere}
 
 @media(min-width:680px){#track-promise-in-the-abyss,#track-vow-on-the-cold-floor{grid-template-columns:minmax(180px,260px) minmax(0,1fr)}}@media(max-width:550px){#track-promise-in-the-abyss .track-cover,#track-vow-on-the-cold-floor .track-cover{max-width:320px}}
+
+/* Label credits */
+.music-label{display:flex;align-items:baseline;flex-wrap:wrap;gap:.25rem .75rem;margin:0 0 1.1rem;color:var(--dim)}
+.music-label a,.footer-label a{color:var(--paper);text-decoration-color:var(--line)}
+.music-label a:hover,.footer-label a:hover{color:var(--blue);text-decoration-color:currentColor}
+.label-ja{display:inline-block;color:var(--dim);font-size:.8em;margin-inline-start:.35em}
+.label-profile{margin:1.4rem 0;padding:clamp(1rem,3vw,1.55rem);background:var(--panel);border:1px solid var(--line);border-inline-start:2px solid var(--blue);scroll-margin-top:110px}
+.label-profile h3{margin:.25rem 0;font-size:clamp(1.08rem,2vw,1.45rem);line-height:1.25;font-weight:650}
+.label-profile h3 .label-ja{display:block;margin:.35em 0 0}
+.label-kind{color:var(--dim);margin:.6rem 0 0;font-size:.87rem}
+.label-credits{margin:1rem 0 0;display:grid;gap:.5rem}
+.label-credits div{display:grid;grid-template-columns:minmax(5.8rem,auto) minmax(0,1fr);gap:.55rem;align-items:baseline}
+.label-credits dt{color:var(--dim);font-size:.84rem}
+.label-credits dd{margin:0;overflow-wrap:break-word}
+.footer-label{padding-block:.8rem}
+.footer-label p{margin:.2rem 0}
+.site-footer .footer-label a{padding-block:0}

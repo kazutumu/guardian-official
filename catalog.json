@@ -1,5 +1,14 @@
 {
   "site": "https://kazutumu.github.io/guardian-official/",
+  "label": {
+    "name": "Mori Research Lab Records",
+    "nameJa": "森研究所レコード",
+    "artist": "GUARDIAN",
+    "artistJa": "保護担当",
+    "producer": "Researcher",
+    "producerJa": "研究員",
+    "established": "2026, Japan"
+  },
   "films": [
     {
       "id": "run-guardian",

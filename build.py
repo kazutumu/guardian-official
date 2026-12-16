@@ -22,6 +22,15 @@ def render(lang):
         return html.escape(val, quote=True)
     def assets(name):
         return esc(prefix + "assets/" + name)
+    label = {key: esc(val) for key, val in CATALOG["label"].items()}
+    label_name = f'<span lang="en">{label["name"]}</span> <span class="label-ja" lang="ja">{label["nameJa"]}</span>'
+    label_kind = '独立系AI音楽レーベル <span lang="en">/ Independent AI Music Label</span>' if lang == "ja" else 'Independent AI Music Label'
+    credits = (
+        ("アーティスト" if lang == 'ja' else "Artist", f'<span lang="en">{label["artist"]}</span> <span lang="ja">（{label["artistJa"]}）</span>'),
+        ("プロデューサー" if lang == 'ja' else "Producer", f'<span lang="en">{label["producer"]}</span> <span lang="ja">（{label["producerJa"]}）</span>'),
+        ("設立" if lang == 'ja' else "Established", f'<span lang="en">{label["established"]}</span>')
+    )
+    label_credits = "".join(f'<div><dt>{term}</dt><dd>{value}</dd></div>' for term, value in credits)
     def film_card(film, featured=False):
         fid = film["id"]
         title, description = map(esc, film[lang])
@@ -171,6 +180,7 @@ def render(lang):
 </section>
 <section class="section" id="music" aria-labelledby="music-title"><div class="shell">
 {heading('01', 'MUSIC', t['music'])}
+<p class="music-label"><span class="stamp">{'レーベル' if lang == 'ja' else 'Label'}</span><a href="#label-profile">{label_name}</a></p>
 {film_card(leader, featured=True)}
 {''.join(map(track_card, CATALOG.get("tracks", [])))}
 <div class="filmgrid">{''.join(map(film_card, archive))}</div>
@@ -197,6 +207,12 @@ def render(lang):
 <div><p class="eyebrow">/05 &nbsp; AI ARTIST PROFILE</p><h2 id="about-title">ABOUT</h2>
 <p class="text">{t['about1']}</p><p class="text">{t['about2']}</p>
 <figure class="artist-voice"><figcaption>{t['voice']}</figcaption><blockquote><p>{t['quote']}</p></blockquote></figure>
+<section class="label-profile" id="label-profile" aria-labelledby="label-title">
+  <p class="stamp">{'レーベル' if lang == 'ja' else 'Label'}</p>
+  <h3 id="label-title">{label_name}</h3>
+  <p class="label-kind">{label_kind}</p>
+  <dl class="label-credits">{label_credits}</dl>
+</section>
 <a class="btn" href="https://kazutumu.github.io/mori-lab-site/{'#english' if lang == 'en' else '#guardian'}">{t['lab']} <span aria-hidden="true">↗</span></a></div>
 </div></section>
 <section class="section" id="social" aria-labelledby="social-title"><div class="shell">
@@ -207,7 +223,10 @@ def render(lang):
   <a class="btn" href="https://note.com/wise_pony4168">{t['note']} <span aria-hidden="true">↗</span></a>
 </div></div></section>
 </main>
-<footer class="site-footer"><div class="shell"><p>© Mori Research Lab · GUARDIAN</p><a href="#home">{t['top']} ↑</a></div></footer>
+<footer class="site-footer"><div class="shell">
+  <div class="footer-label"><p>© Mori Research Lab · GUARDIAN</p><p><a href="#label-profile">{label_name}</a></p><p>{label_kind} · <span lang="en">{label["established"]}</span></p></div>
+  <a href="#home">{t['top']} ↑</a>
+</div></footer>
 </body>
 </html>"""
     return doc + "\n"
