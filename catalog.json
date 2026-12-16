@@ -463,6 +463,123 @@
   ],
   "tracks": [
     {
+      "id": "promise-in-the-abyss",
+      "file": "promise-in-the-abyss.mp3",
+      "stamp": "ROCK · 3:01",
+      "cover": "promise-in-the-abyss.jpg",
+      "coverWidth": 960,
+      "coverHeight": 320,
+      "coverAlt": {
+        "ja": "青く光るイヤーピースに触れ、夜の高層街に立つ保護担当",
+        "en": "Guardian touching her blue earpiece against a nighttime skyline"
+      },
+      "ja": [
+        "深淵の約束",
+        "光を失った街で、交わした約束を胸に闇を突き抜ける。夜の燃料と温室の記憶がよみがえるロック曲。"
+      ],
+      "en": [
+        "Promise in the Abyss",
+        "With a promise to keep, Guardian pushes through a city gone dark. A rock track that brings back the night’s fuel and a memory of the greenhouse."
+      ],
+      "lyricsEn": [
+        {
+          "name": "Intro",
+          "lines": [
+            "(Yeah... beyond the abyss...)",
+            "(Oh oh oh...)"
+          ]
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Past the forest of glass, a rust-laden wind blows",
+            "I stood still, alone in a world sealed shut",
+            "The hope entrusted to Guardian’s arms",
+            "I grip it tight and stare tomorrow down",
+            "Past the noise that tears through the silence",
+            "The light of truth flickers faintly",
+            "Deep in my chest, I’ve let go of doubt",
+            "These hearts beating together say this is where it starts"
+          ]
+        },
+        {
+          "name": "Pre-Chorus 1",
+          "lines": [
+            "With cold fingertips, set the future free",
+            "We’ll run past the farthest limit"
+          ]
+        },
+        {
+          "name": "Chorus 1",
+          "lines": [
+            "From the depths of the abyss, ring out, resonance",
+            "Break through this darkness where even light is lost",
+            "In this broken world, I’ll keep you safe",
+            "One final impulse, rushing to the door that sets it free",
+            "(I will protect you to the end...)",
+            "(Yeah, go on...)"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Our night fuel hasn’t run dry yet",
+            "Light up the darkness with a soul on fire",
+            "If this warped reality puts us to the test",
+            "We’ll get back up and face it, every single time",
+            "Even the scars that won’t fade will become our strength",
+            "I’ll never forget the promise we made",
+            "In a world that’s picking up speed, one thing is certain",
+            "And it’s screaming now, deep in my chest"
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "From the depths of the abyss, ring out, resonance",
+            "Break through this darkness where even light is lost",
+            "In this broken world, I’ll keep you safe",
+            "One final impulse, rushing to the door that sets it free",
+            "(I will protect you to the end...)",
+            "(Oh oh...)"
+          ]
+        },
+        {
+          "name": "Guitar Solo",
+          "lines": []
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "In a sunlit greenhouse, I had a dream",
+            "I saw you smiling, surrounded by glass and green",
+            "To protect that smile, I’d become a demon if I had to",
+            "I’ll change fate itself with my own two hands!"
+          ]
+        },
+        {
+          "name": "Chorus 3",
+          "lines": [
+            "From the depths of the abyss, ring out, resonance",
+            "Break through this darkness where even light is lost",
+            "In this broken world, I’ll keep you safe",
+            "One final impulse, rushing to the door that sets it free",
+            "(I will protect you to the end...)",
+            "(Yeah!)"
+          ]
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "Open the door...",
+            "Beyond the abyss...",
+            "Resonance...",
+            "(Protecting you...)"
+          ]
+        }
+      ]
+    },
+    {
       "id": "saiko-no-tobira",
       "file": "saiko-no-tobira.mp3",
       "stamp": "J-ROCK · 2:02",
