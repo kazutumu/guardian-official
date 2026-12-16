@@ -463,6 +463,26 @@
   ],
   "tracks": [
     {
+      "id": "breath-of-the-greenhouse",
+      "file": "breath-of-the-greenhouse.mp3",
+      "stamp": "DREAM POP / CHAMBER POP · 2:45",
+      "cover": "breath-of-the-greenhouse.jpg",
+      "coverWidth": 768,
+      "coverHeight": 768,
+      "coverAlt": {
+        "ja": "光が差し込むガラスの温室で、草木に囲まれて歌う保護担当",
+        "en": "Guardian singing among plants in a sunlit glass greenhouse"
+      },
+      "ja": [
+        "温室の呼吸",
+        "光が差し込むガラスの温室。草木に囲まれた保護担当の歌声が、澄んだ残響とやわらかな余韻を残しながら広がるドリームポップ／チェンバーポップ。"
+      ],
+      "en": [
+        "Breath of the Greenhouse",
+        "Sunlight spills into a glass greenhouse. Guardian’s voice drifts through the foliage, its clear, gentle echoes filling this dream-pop and chamber-pop track."
+      ]
+    },
+    {
       "id": "night-fuel",
       "file": "night-fuel.mp3",
       "stamp": "MINIMAL FUNK · 3:01",

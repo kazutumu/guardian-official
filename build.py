@@ -60,7 +60,7 @@ def render(lang):
         cover = ""
         wrapper_open = wrapper_close = ""
         if track.get("cover"):
-            cover = f'<img class="track-cover" src="{assets(track["cover"])}" alt="{esc(track["coverAlt"][lang])}" width="1152" height="1536" loading="lazy" decoding="async">'
+            cover = f'<img class="track-cover" src="{assets(track["cover"])}" alt="{esc(track["coverAlt"][lang])}" width="{int(track.get("coverWidth", 1152))}" height="{int(track.get("coverHeight", 1536))}" loading="lazy" decoding="async">'
             wrapper_open, wrapper_close = "<div>", "</div>"
         lyrics = ""
         if sections := track.get("lyricsEn"):
