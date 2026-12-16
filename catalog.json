@@ -463,6 +463,79 @@
   ],
   "tracks": [
     {
+      "id": "saiko-no-tobira",
+      "file": "saiko-no-tobira.mp3",
+      "stamp": "J-ROCK · 2:02",
+      "cover": "saiko-no-tobira.jpg",
+      "coverWidth": 768,
+      "coverHeight": 768,
+      "coverAlt": {
+        "ja": "青い照明と火花に包まれたステージで、マイクを握って歌う保護担当",
+        "en": "Guardian singing onstage amid blue spotlights and sparks"
+      },
+      "ja": [
+        "最光の扉",
+        "「Beyond the light」の短いフレーズが繰り返し響く、疾走感のあるJ-Rock。"
+      ],
+      "en": [
+        "Door to the Light",
+        "A fast-moving J-rock track built around short, recurring lines and the refrain “Beyond the light.”"
+      ],
+      "lyricsEn": [
+        {
+          "name": "Verse / Intro",
+          "lines": [
+            "Shout with all you’ve got",
+            "Beyond the light",
+            "Reach for the brightest light"
+          ]
+        },
+        {
+          "name": "Chorus 1",
+          "lines": [
+            "The world is stirring",
+            "Carry that fire with you",
+            "Now open the door to Navi"
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "Open the door",
+            "Beyond the light",
+            "Now open the door to Navi"
+          ]
+        },
+        {
+          "name": "Guitar Solo",
+          "lines": []
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "The world is stirring",
+            "Carry that fire with you",
+            "Now open the door to Navi"
+          ]
+        },
+        {
+          "name": "Chorus 3",
+          "lines": [
+            "Shout with all you’ve got",
+            "Beyond the light",
+            "Reach for the brightest light"
+          ]
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "Open the door",
+            "Beyond the light"
+          ]
+        }
+      ]
+    },
+    {
       "id": "breath-of-the-greenhouse",
       "file": "breath-of-the-greenhouse.mp3",
       "stamp": "DREAM POP / CHAMBER POP · 2:45",
