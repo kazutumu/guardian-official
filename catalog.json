@@ -463,6 +463,19 @@
   ],
   "tracks": [
     {
+      "id": "run-guardian",
+      "file": "run-guardian-song.mp3",
+      "stamp": "ROCK · 2:58",
+      "ja": [
+        "走れ、ガーディアン",
+        "街が息を止める夜、闇を抜けて走るガーディアン。オリジナル曲の音源。"
+      ],
+      "en": [
+        "Run, Guardian!",
+        "The original rock track. The city holds its breath as Guardian runs through the dark."
+      ]
+    },
+    {
       "id": "blue-signal",
       "file": "blue-signal-hard-rock.mp3",
       "stamp": "HARD ROCK · 3:00",

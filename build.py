@@ -53,7 +53,9 @@ def render(lang):
         name, description = map(esc, track[lang])
         source = assets(track["file"])
         label = "音源を聴く" if lang == "ja" else "Listen to the track"
-        clip = "10秒のMVを見る" if lang == "ja" else "Watch the 10-second MV"
+        short_clip = track["id"] == "blue-signal"
+        clip = (("10秒のMVを見る" if short_clip else "英語字幕付きMVを見る") if lang == "ja"
+                else ("Watch the 10-second MV" if short_clip else "Watch the English-subtitled MV"))
         return f"""<article class="track-card card-copy" id="track-{tid}">
   <p class="stamp">{esc(track["stamp"])} · AUDIO</p>
   <h3 id="track-title-{tid}">{name}</h3><p>{description}</p>
