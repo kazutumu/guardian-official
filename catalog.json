@@ -460,5 +460,20 @@
         "Guardian smiling among snow-covered trees."
       ]
     }
+  ],
+  "tracks": [
+    {
+      "id": "blue-signal",
+      "file": "blue-signal-hard-rock.mp3",
+      "stamp": "HARD ROCK · 3:00",
+      "ja": [
+        "君の影を越えて（Blue Signal）",
+        "雨に濡れた街を駆ける、ハードロック版の音源。"
+      ],
+      "en": [
+        "Blue Signal",
+        "The hard rock recording of Blue Signal, set in a rain-soaked city."
+      ]
+    }
   ]
 }

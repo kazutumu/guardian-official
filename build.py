@@ -48,6 +48,21 @@ def render(lang):
     <p class="media-foot"><a href="{assets(fid + '.mp4')}">{t['open']} <span aria-hidden="true">↗</span></a></p>
 {manga_link}{extended_link}  </div>
 </article>"""
+    def track_card(track):
+        tid = esc(track["id"])
+        name, description = map(esc, track[lang])
+        source = assets(track["file"])
+        label = "音源を聴く" if lang == "ja" else "Listen to the track"
+        clip = "10秒のMVを見る" if lang == "ja" else "Watch the 10-second MV"
+        return f"""<article class="track-card card-copy" id="track-{tid}">
+  <p class="stamp">{esc(track["stamp"])} · AUDIO</p>
+  <h3 id="track-title-{tid}">{name}</h3><p>{description}</p>
+  <audio controls preload="none" aria-labelledby="track-title-{tid}">
+    <source src="{source}" type="audio/mpeg">
+    <a href="{source}">{label}</a>
+  </audio>
+  <p class="media-foot"><a href="{source}">{label} <span aria-hidden="true">↗</span></a> · <a href="#film-{tid}">{clip} <span aria-hidden="true">↓</span></a></p>
+</article>"""
     def book_card(book):
         name, description = map(esc, book[lang])
         def channel_link(url, label, secondary=False):
@@ -138,6 +153,7 @@ def render(lang):
 <section class="section" id="music" aria-labelledby="music-title"><div class="shell">
 {heading('01', 'MUSIC', t['music'])}
 {film_card(leader, featured=True)}
+{''.join(map(track_card, CATALOG.get("tracks", [])))}
 <div class="filmgrid">{''.join(map(film_card, archive))}</div>
 </div></section>
 <section class="section" id="books" aria-labelledby="books-title"><div class="shell">

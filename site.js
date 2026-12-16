@@ -1,9 +1,9 @@
 'use strict';
-const movies = Array.from(document.querySelectorAll('video'));
+const players = Array.from(document.querySelectorAll('video, audio'));
 document.addEventListener('play', event => {
-  if (!movies.includes(event.target)) return;
-  for (const movie of movies) {
-    if (movie !== event.target && !movie.paused) movie.pause();
+  if (!players.includes(event.target)) return;
+  for (const player of players) {
+    if (player !== event.target && !player.paused) player.pause();
   }
 }, true);
 const switcher = document.querySelector('[data-language]');

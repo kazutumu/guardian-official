@@ -47,3 +47,5 @@ html[lang="ja"] .tagline span{white-space:nowrap}
 /* Keep Guardian's eyes visible while the city shot crops on phones. */
 @media(max-width:780px){.hero-art{object-position:57% 30%}}
 @media(min-width:781px){.hero-art{object-position:50% 27%}}
+
+.track-card{margin-block:clamp(18px,3vw,36px);border:1px solid var(--line);background:var(--panel);scroll-margin-top:100px}.track-card audio{display:block;width:100%;max-width:520px;margin-block:1rem}
