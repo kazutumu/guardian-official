@@ -62,6 +62,16 @@ def render(lang):
         if track.get("cover"):
             cover = f'<img class="track-cover" src="{assets(track["cover"])}" alt="{esc(track["coverAlt"][lang])}" width="1152" height="1536" loading="lazy" decoding="async">'
             wrapper_open, wrapper_close = "<div>", "</div>"
+        lyrics = ""
+        if sections := track.get("lyricsEn"):
+            lyrics_label = "英訳歌詞を読む" if lang == "ja" else "Read the lyrics in English"
+            lyrics_note = "日本語で歌われている歌詞の英訳です。" if lang == "ja" else "English translation of the original Japanese lyrics."
+            blocks = []
+            for section in sections:
+                verses = "<br>".join(map(esc, section["lines"]))
+                stanza = f"<p>{verses}</p>" if verses else ""
+                blocks.append(f'<div class="lyric-stanza"><h4>{esc(section["name"])}</h4>{stanza}</div>')
+            lyrics = f'<details class="track-lyrics" id="lyrics-{tid}"><summary>{lyrics_label}</summary><p class="lyrics-note">{lyrics_note}</p><div class="lyrics-body" lang="en">{"".join(blocks)}</div></details>'
         card_class = "track-card card-copy" + (" track-card--illustrated" if cover else "")
         return f"""<article class="{card_class}" id="track-{tid}">{cover}{wrapper_open}
   <p class="stamp">{esc(track["stamp"])} · AUDIO</p>
@@ -70,7 +80,7 @@ def render(lang):
     <source src="{source}" type="audio/mpeg">
     <a href="{source}">{label}</a>
   </audio>
-  <p class="media-foot"><a href="{source}">{label} <span aria-hidden="true">↗</span></a>{clip_link}</p>{wrapper_close}
+  <p class="media-foot"><a href="{source}">{label} <span aria-hidden="true">↗</span></a>{clip_link}</p>{lyrics}{wrapper_close}
 </article>"""
     def book_card(book):
         name, description = map(esc, book[lang])
