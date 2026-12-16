@@ -49,3 +49,5 @@ html[lang="ja"] .tagline span{white-space:nowrap}
 @media(min-width:781px){.hero-art{object-position:50% 27%}}
 
 .track-card{margin-block:clamp(18px,3vw,36px);border:1px solid var(--line);background:var(--panel);scroll-margin-top:100px}.track-card audio{display:block;width:100%;max-width:520px;margin-block:1rem}
+
+.track-card--illustrated{display:grid;grid-template-columns:minmax(94px,148px) minmax(0,1fr);gap:clamp(14px,3vw,32px);align-items:center}.track-cover{display:block;width:100%;height:auto;border:1px solid var(--line)}@media(max-width:550px){.track-card--illustrated{grid-template-columns:minmax(0,1fr)}.track-cover{max-width:115px}}

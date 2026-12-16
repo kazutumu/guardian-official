@@ -56,14 +56,21 @@ def render(lang):
         short_clip = track["id"] == "blue-signal"
         clip = (("10秒のMVを見る" if short_clip else "英語字幕付きMVを見る") if lang == "ja"
                 else ("Watch the 10-second MV" if short_clip else "Watch the English-subtitled MV"))
-        return f"""<article class="track-card card-copy" id="track-{tid}">
+        clip_link = f' · <a href="#film-{tid}">{clip} <span aria-hidden="true">↓</span></a>' if any(f["id"] == track["id"] for f in CATALOG["films"]) else ""
+        cover = ""
+        wrapper_open = wrapper_close = ""
+        if track.get("cover"):
+            cover = f'<img class="track-cover" src="{assets(track["cover"])}" alt="{esc(track["coverAlt"][lang])}" width="1152" height="1536" loading="lazy" decoding="async">'
+            wrapper_open, wrapper_close = "<div>", "</div>"
+        card_class = "track-card card-copy" + (" track-card--illustrated" if cover else "")
+        return f"""<article class="{card_class}" id="track-{tid}">{cover}{wrapper_open}
   <p class="stamp">{esc(track["stamp"])} · AUDIO</p>
   <h3 id="track-title-{tid}">{name}</h3><p>{description}</p>
   <audio controls preload="none" aria-labelledby="track-title-{tid}">
     <source src="{source}" type="audio/mpeg">
     <a href="{source}">{label}</a>
   </audio>
-  <p class="media-foot"><a href="{source}">{label} <span aria-hidden="true">↗</span></a> · <a href="#film-{tid}">{clip} <span aria-hidden="true">↓</span></a></p>
+  <p class="media-foot"><a href="{source}">{label} <span aria-hidden="true">↗</span></a>{clip_link}</p>{wrapper_close}
 </article>"""
     def book_card(book):
         name, description = map(esc, book[lang])

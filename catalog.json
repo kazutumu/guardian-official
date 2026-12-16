@@ -463,6 +463,24 @@
   ],
   "tracks": [
     {
+      "id": "night-fuel",
+      "file": "night-fuel.mp3",
+      "stamp": "MINIMAL FUNK · 3:01",
+      "cover": "night-fuel-cover.jpg",
+      "coverAlt": {
+        "ja": "夜のオフィスで黒いベースを弾く保護担当",
+        "en": "Guardian playing a black bass in an office at night"
+      },
+      "ja": [
+        "夜の燃料",
+        "差し戻しの通知を目にした夜。気持ちを切り替えようとする静かな強さを、重いベースのグルーヴに乗せたミニマル・ファンク。"
+      ],
+      "en": [
+        "Night Fuel",
+        "A return notice arrives after dark. A heavy bass groove carries the quiet resolve to reset and move forward in this minimal funk track."
+      ]
+    },
+    {
       "id": "run-guardian",
       "file": "run-guardian-song.mp3",
       "stamp": "ROCK · 2:58",
