@@ -54,4 +54,4 @@ html[lang="ja"] .tagline span{white-space:nowrap}
 
 .track-lyrics{margin-top:1.2rem;border-top:1px solid var(--line);max-width:650px}.track-card--illustrated:has(.track-lyrics[open]){align-items:start}.track-lyrics summary{color:var(--blue);cursor:pointer;padding-block:.7rem;min-height:44px}.track-lyrics .lyrics-note{color:var(--dim);font-size:.9rem;margin:0 0 1.2rem}.lyric-stanza{margin-bottom:1.1rem}.lyric-stanza h4{color:var(--blue);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 .25rem}.lyric-stanza p{margin:0;overflow-wrap:anywhere}
 
-@media(min-width:680px){#track-promise-in-the-abyss{grid-template-columns:minmax(180px,260px) minmax(0,1fr)}}@media(max-width:550px){#track-promise-in-the-abyss .track-cover{max-width:320px}}
+@media(min-width:680px){#track-promise-in-the-abyss,#track-vow-on-the-cold-floor{grid-template-columns:minmax(180px,260px) minmax(0,1fr)}}@media(max-width:550px){#track-promise-in-the-abyss .track-cover,#track-vow-on-the-cold-floor .track-cover{max-width:320px}}

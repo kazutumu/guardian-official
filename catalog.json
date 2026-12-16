@@ -463,6 +463,93 @@
   ],
   "tracks": [
     {
+      "id": "vow-on-the-cold-floor",
+      "file": "vow-on-the-cold-floor.mp3",
+      "stamp": "SLOW TEMPO / BASS · 3:00",
+      "cover": "vow-on-the-cold-floor.jpg",
+      "coverWidth": 960,
+      "coverHeight": 540,
+      "coverAlt": {
+        "ja": "窓明かりが落ちる冷たい床に、アンプとノートが置かれた静かな部屋",
+        "en": "An amp and notebook on a cold floor in a quiet room lit by its windows"
+      },
+      "ja": [
+        "冷たい床の誓い",
+        "静かな部屋にベースが響く。言葉にならない痛みを抱えながら、それでも進むという誓いを、ゆっくりした低音に乗せた一曲。"
+      ],
+      "en": [
+        "Vow on the Cold Floor",
+        "Bass echoes in a quiet room. A slow, bass-led song about carrying a pain that words can’t hold and finding the resolve to keep going."
+      ],
+      "lyricsEn": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "In the quiet room,",
+            "the bass rings out.",
+            "The weight of failure",
+            "sinks into my shoulders.",
+            "I lower my eyes",
+            "to the cold floor",
+            "and simply melt",
+            "into the depths of night."
+          ]
+        },
+        {
+          "name": "Chorus 1",
+          "lines": [
+            "A light that won’t go out",
+            "held close to my chest,",
+            "a pain I carry",
+            "that words can’t hold.",
+            "Still, I go on,",
+            "through the dark,",
+            "because a steady heartbeat",
+            "is right here."
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Beyond the window,",
+            "the city sleeps.",
+            "The lights go out",
+            "and the loneliness grows.",
+            "Still, my heart",
+            "won’t break.",
+            "I carve deep",
+            "a quiet vow."
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "A light that won’t go out",
+            "held close to my chest,",
+            "a pain I carry",
+            "that words can’t hold.",
+            "Still, I go on,",
+            "through the dark,",
+            "because a steady heartbeat",
+            "is right here."
+          ]
+        },
+        {
+          "name": "Instrumental",
+          "lines": []
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "(Fading softly...)",
+            "(Final words)",
+            "Because I’m",
+            "still here."
+          ]
+        }
+      ]
+    },
+    {
       "id": "promise-in-the-abyss",
       "file": "promise-in-the-abyss.mp3",
       "stamp": "ROCK · 3:01",
