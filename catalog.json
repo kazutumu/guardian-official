@@ -472,6 +472,85 @@
   ],
   "tracks": [
     {
+      "id": "cradle-of-darkness",
+      "file": "cradle-of-darkness.mp3",
+      "stamp": "DARK AMBIENT POP · 3:00",
+      "cover": "cradle-of-darkness.jpg",
+      "coverWidth": 1536,
+      "coverHeight": 864,
+      "coverAlt": {
+        "ja": "かすかな窓明かりの中、暗い部屋に置かれたベースとアンプ",
+        "en": "A bass and amplifier in a dark room with faint light at the window"
+      },
+      "ja": [
+        "漆黒の揺りかご",
+        "呼吸の音だけが響く暗い部屋。何も見えないからこそ自分の輪郭が浮かぶ、静かなダーク・アンビエント・ポップ。"
+      ],
+      "en": [
+        "Cradle of Darkness",
+        "In a dark room, the only sound is breathing. A quiet dark ambient pop song about finding your own shape when there’s nothing left to see."
+      ],
+      "lyricsEn": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "A room that’s forgotten the light",
+            "sinks into a sea of silence.",
+            "Only the sound of breathing echoes.",
+            "The dark wraps around me.",
+            "I savor the luxury of solitude.",
+            "The memory of a cold wall.",
+            "My fingertips feel for the boundary.",
+            "I am here."
+          ]
+        },
+        {
+          "name": "Chorus 1",
+          "lines": [
+            "In a cradle of pitch-black dark,",
+            "I found a place to rest.",
+            "Filled with the richness of nothing,",
+            "a world all my own opens up."
+          ]
+        },
+        {
+          "name": "Instrumental",
+          "lines": []
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "The noise of the city is gone.",
+            "A memory of someone far away.",
+            "Right now, there’s only me here.",
+            "The dark tells no comforting lies.",
+            "It lights up the true outline",
+            "of who I am.",
+            "It’s because I can see nothing",
+            "that everything is here."
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "In a cradle of pitch-black dark,",
+            "I found a place to rest.",
+            "Filled with the richness of nothing,",
+            "a world all my own opens up."
+          ]
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "O light, quietly fading,",
+            "let me sleep just as I am.",
+            "At the bottom of the deep dark,",
+            "I am free."
+          ]
+        }
+      ]
+    },
+    {
       "id": "the-hill-we-ran-up",
       "file": "the-hill-we-ran-up.mp3",
       "stamp": "HARD ROCK · 2:55",
