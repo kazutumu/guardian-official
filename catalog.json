@@ -472,6 +472,90 @@
   ],
   "tracks": [
     {
+      "id": "the-hill-we-ran-up",
+      "file": "the-hill-we-ran-up.mp3",
+      "stamp": "HARD ROCK · 2:55",
+      "cover": "the-hill-we-ran-up.jpg",
+      "coverWidth": 1536,
+      "coverHeight": 864,
+      "coverAlt": {
+        "ja": "夏雲の下、海沿いの坂道とガードレールに立てかけた自転車",
+        "en": "A bicycle by the guardrail on a coastal hill under summer clouds"
+      },
+      "ja": [
+        "あの日、駆け抜けた坂道",
+        "夕焼けの坂道、破れたノート、泥だらけの靴。あの夏の夢も傷跡も誇りに変えて駆け抜ける、青春ハードロック。"
+      ],
+      "en": [
+        "The Hill We Ran Up",
+        "A hill at sunset, a torn notebook, and shoes caked with mud. A hard rock song about the dreams and scars of a summer that still burns."
+      ],
+      "lyricsEn": [
+        {
+          "name": "Intro",
+          "lines": [
+            "(Driving drums and guitar open the song.)"
+          ]
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "We ran up that hill one summer, breathless.",
+            "I can still see your face in the sunset glow.",
+            "There was more to the dream we scrawled in that torn notebook.",
+            "Deep in my chest it smolders, saying, “I’m not gone.”"
+          ]
+        },
+        {
+          "name": "Chorus 1",
+          "lines": [
+            "Shout it out to the future we believed in back then!",
+            "Let loose the fire in your chest that no one can put out!",
+            "Even the scars from scraped skin become something to be proud of.",
+            "Our youth isn’t over. Let the sparks fly!"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "I carved it in the corner of a desk covered in doodles.",
+            "What I wouldn’t give up was never a lie.",
+            "In those mud-caked shoes, it felt like we could go anywhere.",
+            "I’m going back to see that invincible smile again."
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "Shout it out to the future we believed in back then!",
+            "Let loose the fire in your chest that no one can put out!",
+            "Even the scars from scraped skin become something to be proud of.",
+            "Our youth isn’t over. Let the sparks fly!"
+          ]
+        },
+        {
+          "name": "Guitar Solo",
+          "lines": []
+        },
+        {
+          "name": "Chorus 3",
+          "lines": [
+            "Shout it out to the future we believed in back then!",
+            "Let loose the fire in your chest that no one can put out!",
+            "Even the scars from scraped skin become something to be proud of.",
+            "Our youth isn’t over. Let the sparks fly!"
+          ]
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "Oh oh oh...",
+            "It’s still burning!"
+          ]
+        }
+      ]
+    },
+    {
       "id": "where-the-blue-light-leads",
       "file": "where-the-blue-light-leads.mp3",
       "stamp": "SYMPHONIC ROCK · 2:58",
