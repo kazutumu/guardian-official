@@ -472,6 +472,106 @@
   ],
   "tracks": [
     {
+      "id": "where-the-blue-light-leads",
+      "file": "where-the-blue-light-leads.mp3",
+      "stamp": "SYMPHONIC ROCK · 2:58",
+      "cover": "where-the-blue-light-leads.jpg",
+      "coverWidth": 1536,
+      "coverHeight": 864,
+      "coverAlt": {
+        "ja": "コンサートホールでオーケストラを背に歌う保護担当",
+        "en": "GUARDIAN singing in front of an orchestra in a concert hall"
+      },
+      "ja": [
+        "蒼い灯火の行方",
+        "荒れたホームに響くアカペラから、ピアノとヴァイオリン、激しいロックへ。最後は静かなピアノに戻るシンフォニックロック。"
+      ],
+      "en": [
+        "Where the Blue Light Leads",
+        "A lone voice echoes across a ruined platform. Piano and violin give way to a surge of rock, before the song settles back into quiet piano."
+      ],
+      "lyricsEn": [
+        {
+          "name": "Intro / A Cappella",
+          "lines": [
+            "I stand alone on a broken platform,",
+            "listening for a train long gone.",
+            "A song echoes through the empty night."
+          ]
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Puddles gather on the cracked floor.",
+            "Scars are scrawled across the grimy walls.",
+            "The rusted red train",
+            "sleeps now, never to move again."
+          ]
+        },
+        {
+          "name": "Chorus 1",
+          "lines": [
+            "Can you hear the voice that lingers here?",
+            "It lights a way through the darkness.",
+            "The voice that lingers here keeps ringing out.",
+            "I’ll keep singing until it reaches you.",
+            "A blue light flickers,",
+            "holding my heart together."
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Bright paint screams from the walls.",
+            "Scattered sheets of paper erase the future.",
+            "A flickering light looks like a signal,",
+            "but it leads me astray."
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "Can you hear the voice that lingers here?",
+            "It lights a way through the darkness.",
+            "The voice that lingers here keeps ringing out.",
+            "I’ll keep singing until it reaches you.",
+            "A blue light flickers,",
+            "holding my heart together."
+          ]
+        },
+        {
+          "name": "Instrumental",
+          "lines": []
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "(In the distance) a light comes on.",
+            "It lights up (my) night.",
+            "I gather the voices left behind",
+            "and let the light shine now."
+          ]
+        },
+        {
+          "name": "Chorus 3",
+          "lines": [
+            "Can you hear the voice that lingers here?",
+            "It lights a way through the darkness.",
+            "The voice that lingers here keeps ringing out.",
+            "I’ll keep singing until it reaches you.",
+            "A blue light flickers,",
+            "holding my heart together."
+          ]
+        },
+        {
+          "name": "Outro / Piano",
+          "lines": [
+            "(The voice is still here…)"
+          ]
+        }
+      ]
+    },
+    {
       "id": "heartbeat-on-the-platform",
       "file": "heartbeat-on-the-platform.mp3",
       "stamp": "HARD ROCK · 3:00",
