@@ -472,6 +472,105 @@
   ],
   "tracks": [
     {
+      "id": "tear-through-the-dark",
+      "file": "tear-through-the-dark.mp3",
+      "stamp": "DARK MODERN HARD ROCK · 3:03",
+      "cover": "tear-through-the-dark.jpg",
+      "coverWidth": 1536,
+      "coverHeight": 1536,
+      "coverAlt": {
+        "ja": "冷たい雨が降る夜の路地に街灯が映る",
+        "en": "Streetlights reflect in a rain-soaked alley at night"
+      },
+      "ja": [
+        "闇を切り裂く",
+        "冷たい雨が降る街で、裏切りの痛みを抱えながらも歩き出す。重いベースとギターに、消えない希望を託したダーク・モダンハードロック。"
+      ],
+      "en": [
+        "Tear Through the Dark",
+        "Cold rain falls on a city that has turned its back. Heavy bass and guitar drive this dark modern hard rock track about finding the will to move forward without letting go of hope."
+      ],
+      "lyricsEn": [
+        {
+          "name": "Intro",
+          "lines": [
+            "(Heavy bass and guitar open the track.)"
+          ]
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Cold rain soaks the city streets.",
+            "I’m searching for a light about to go out.",
+            "No one has an answer.",
+            "We just wander in the dark.",
+            "(Only one thing lights the ground beneath my feet:)",
+            "(my own unshakable will.)",
+            "The hands of the clock have gone wild.",
+            "There’s no way to stop them now."
+          ]
+        },
+        {
+          "name": "Pre-Chorus 1",
+          "lines": [
+            "Let out a scream beyond your limits.",
+            "Break the chains and take flight.",
+            "(There’s nothing left to fear.)",
+            "(Set your soul on fire.)"
+          ]
+        },
+        {
+          "name": "Chorus 1",
+          "lines": [
+            "Seize the light. Tear through the dark.",
+            "Rise from the depths of despair.",
+            "(I’ll never waver again.)",
+            "On toward the blazing light that shows the way ahead.",
+            "With a vow in my heart, I take the first step now.",
+            "Let it mark the start of a journey with no end.",
+            "(Keep pushing on, however far.)",
+            "Hold on to hope that never dies."
+          ]
+        },
+        {
+          "name": "Guitar Solo",
+          "lines": []
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "The city of lies sleeps in silence.",
+            "Shadows of betrayal stir.",
+            "Even if what I trusted turns its back on me",
+            "and leaves a wound deep in my heart,",
+            "(my tears have run dry, and only anger)",
+            "(drives me hard from behind.)",
+            "Give in to the urge that won’t let up.",
+            "Drag the truth into the open."
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "Seize the light. Tear through the dark.",
+            "Rise from the depths of despair.",
+            "(I’ll never waver again.)",
+            "On toward the blazing light that shows the way ahead.",
+            "With a vow in my heart, I take the first step now.",
+            "Let it mark the start of a journey with no end.",
+            "(Keep pushing on, however far.)",
+            "Hold on to hope that never dies."
+          ]
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "Hold on… to hope that never dies."
+          ]
+        }
+      ]
+    },
+    {
       "id": "a-light-that-never-fades",
       "file": "a-light-that-never-fades.mp3",
       "stamp": "PIANO BALLAD · 3:01",
