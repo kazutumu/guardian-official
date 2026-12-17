@@ -472,6 +472,94 @@
   ],
   "tracks": [
     {
+      "id": "heartbeat-on-the-platform",
+      "file": "heartbeat-on-the-platform.mp3",
+      "stamp": "HARD ROCK · 3:00",
+      "cover": "heartbeat-on-the-platform.jpg",
+      "coverWidth": 1733,
+      "coverHeight": 1159,
+      "coverAlt": {
+        "ja": "薄暗い地下ホームに停まる銀色の列車",
+        "en": "A silver train beside a dim underground platform"
+      },
+      "ja": [
+        "ホームに残る鼓動",
+        "冷たい風が吹き抜ける無人の地下ホーム。列車が運ぶ日常に背を向け、声が届くまで歌い続けるハードロック。"
+      ],
+      "en": [
+        "Heartbeat on the Platform",
+        "Cold wind sweeps an empty underground platform. As the world rushes past, one voice keeps singing to be heard above it."
+      ],
+      "lyricsEn": [
+        {
+          "name": "Intro",
+          "lines": [
+            "(Hu...)"
+          ]
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Cold wind brushes past my cheek.",
+            "No one’s on the platform underground.",
+            "Past the streaks of light, a shadow fades",
+            "like the doubts I carry.",
+            "The concrete walls laugh coldly.",
+            "I hold my breath in this sealed-off world.",
+            "But something deep in my chest is screaming,",
+            "throwing sparks: This can’t be the end."
+          ]
+        },
+        {
+          "name": "Chorus 1",
+          "lines": [
+            "Cry out, you voice still on the platform.",
+            "Ring out and tear through the dark.",
+            "No matter how far apart we end up,",
+            "nothing can erase what I feel.",
+            "With my back to a world that keeps speeding up,",
+            "I’ll sing until my voice reaches you."
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "The next train brings a rush of wind.",
+            "A beast called everyday life comes hurtling past.",
+            "In the noise leaking from my earphones,",
+            "am I starting to fade away?",
+            "No. I’m standing right here,",
+            "both feet planted firmly on the ground.",
+            "Even if the world forgets me,",
+            "this voice is carving out the truth."
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "Cry out, you voice still on the platform.",
+            "Ring out and tear through the dark.",
+            "No matter how far apart we end up,",
+            "nothing can erase what I feel.",
+            "With my back to a world that keeps speeding up,",
+            "I’ll sing until my voice reaches you."
+          ]
+        },
+        {
+          "name": "Guitar Solo",
+          "lines": []
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "This voice won’t fade…",
+            "My voice stays on the platform…",
+            "(Ooh yeah...)"
+          ]
+        }
+      ]
+    },
+    {
       "id": "after-the-applause",
       "file": "after-the-applause.mp3",
       "stamp": "BALLAD · 3:01",
