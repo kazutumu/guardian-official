@@ -472,6 +472,97 @@
   ],
   "tracks": [
     {
+      "id": "fingertips-in-the-night",
+      "file": "fingertips-in-the-night.mp3",
+      "stamp": "BASS & VOICE · 3:02",
+      "cover": "fingertips-in-the-night.jpg",
+      "coverWidth": 1152,
+      "coverHeight": 1536,
+      "coverAlt": {
+        "ja": "スタジオでベースを抱いて微笑む保護担当",
+        "en": "GUARDIAN smiling and holding a bass in a studio"
+      },
+      "ja": [
+        "夜の指先",
+        "月明かりだけの部屋で、そっとベースの弦を弾く。言葉にならない気持ちが指先から流れ出す、静かな弾き語り。"
+      ],
+      "en": [
+        "Fingertips in the Night",
+        "In a room lit only by the moon, a softly plucked bass string makes the dark tremble. A quiet performance for bass and voice."
+      ],
+      "lyricsEn": [
+        {
+          "name": "Intro",
+          "lines": [
+            "(Soft singing over bass.)"
+          ]
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Moonlight fills the room.",
+            "I hold my breath in the silence.",
+            "When I gently pluck a bass string,",
+            "the cold dark begins to tremble.",
+            "Feelings I can’t put into words",
+            "spill out through my fingertips.",
+            "In this little world of my own,",
+            "this sound alone is proof I’m here."
+          ]
+        },
+        {
+          "name": "Chorus 1",
+          "lines": [
+            "Where does this trembling come from?",
+            "Where does this quiet that fills me come from?",
+            "I let the sound of the bass carry me",
+            "as I swim deep into the dark of night.",
+            "It’s all right if no one hears this song.",
+            "I’m looking for what brings me here, right now."
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "The world outside my window has fallen asleep.",
+            "On a night when no one knows me,",
+            "the sound of the bass speaks to me",
+            "and asks, “Who are you?”",
+            "There’s no need to lie,",
+            "so I look at myself just as I am.",
+            "Out of this silence,",
+            "I sing the song it weaves of what is true."
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "Where does this trembling come from?",
+            "Where does this quiet that fills me come from?",
+            "I let the sound of the bass carry me",
+            "as I swim deep into the dark of night.",
+            "It’s all right if no one hears this song.",
+            "I’m looking for what brings me here, right now."
+          ]
+        },
+        {
+          "name": "Instrumental",
+          "lines": [
+            "(Bass solo.)"
+          ]
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "The moonlight slowly fades.",
+            "Before a new morning begins,",
+            "I hold this sound alone close to me",
+            "and quietly fall asleep."
+          ]
+        }
+      ]
+    },
+    {
       "id": "cradle-of-darkness",
       "file": "cradle-of-darkness.mp3",
       "stamp": "DARK AMBIENT POP · 3:00",
