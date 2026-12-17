@@ -61,6 +61,7 @@ def render(lang):
         tid = esc(track["id"])
         name, description = map(esc, track[lang])
         source = assets(track["file"])
+        source_type = "audio/mp4" if track["file"].endswith(".m4a") else "audio/mpeg"
         label = "音源を聴く" if lang == "ja" else "Listen to the track"
         short_clip = track["id"] == "blue-signal"
         clip = (("10秒のMVを見る" if short_clip else "英語字幕付きMVを見る") if lang == "ja"
@@ -86,7 +87,7 @@ def render(lang):
   <p class="stamp">{esc(track["stamp"])} · AUDIO</p>
   <h3 id="track-title-{tid}">{name}</h3><p>{description}</p>
   <audio controls preload="none" aria-labelledby="track-title-{tid}">
-    <source src="{source}" type="audio/mpeg">
+    <source src="{source}" type="{source_type}">
     <a href="{source}">{label}</a>
   </audio>
   <p class="media-foot"><a href="{source}">{label} <span aria-hidden="true">↗</span></a>{clip_link}</p>{lyrics}{wrapper_close}

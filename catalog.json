@@ -472,6 +472,89 @@
   ],
   "tracks": [
     {
+      "id": "night-fuel-ii",
+      "file": "night-fuel-ii.m4a",
+      "stamp": "MINIMAL FUNK · 3:01",
+      "cover": "night-fuel-ii.jpg",
+      "coverWidth": 697,
+      "coverHeight": 698,
+      "coverAlt": {
+        "ja": "青い光の中、木の台に置かれたベース",
+        "en": "A bass guitar resting on a wooden table in blue light"
+      },
+      "ja": [
+        "夜の燃料ⅱ",
+        "不合格の知らせを明日への燃料に変える。初代と同じ歌詞を、間奏で旋律を奏でるベースが支える別バージョン。"
+      ],
+      "en": [
+        "Night Fuel II",
+        "Turning a rejection into fuel for tomorrow. The original lyrics return in a new version, with a melodic bass break at its center."
+      ],
+      "lyricsEn": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "My trembling fingertips hover in the blue light",
+            "Tracing the words on the tablet, then stopping",
+            "“We regret to inform you,” one clipped line",
+            "Sinks like lead into the quiet night",
+            "The words “Run Guardian” never light up",
+            "They drift to sleep deep in a folder",
+            "I told myself I never got my hopes up",
+            "Even acting tough feels hollow in this silent office"
+          ]
+        },
+        {
+          "name": "Chorus 1",
+          "lines": [
+            "Only the bass knows this song for a night with nowhere to go",
+            "I’ll turn even that rejection into fuel",
+            "I’ll play it on my own, even if nobody’s listening",
+            "I’ll shake the world with this heavy low end",
+            "(Oh, turn it up...)",
+            "I’m not done yet",
+            "Past the blue light, I’ll sketch my next dream"
+          ]
+        },
+        {
+          "name": "Instrumental Break: Melodic Bass",
+          "lines": []
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "I swallow the coffee that’s gone stone cold",
+            "As the bitterness spreads, my resolve sharpens",
+            "In the window I look like I might cry",
+            "But a little flame is still burning in my eyes",
+            "There was never any perfect plan",
+            "I get stronger through the hurt. That’s my way",
+            "Dawn is still a long way off, but as long as I have this rhythm",
+            "I won’t take a single step back. Not one."
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "Only the bass knows this song for a night with nowhere to go",
+            "I’ll turn even that rejection into fuel",
+            "I’ll play it on my own, even if nobody’s listening",
+            "I’ll shake the world with this heavy low end",
+            "(Yeah, watch me now...)",
+            "I’m not done yet",
+            "Past the blue light, I’ll sketch my next dream"
+          ]
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "(Fading out...)",
+            "Tomorrow, I’ll be stronger."
+          ]
+        }
+      ]
+    },
+    {
       "id": "fingertips-in-the-night",
       "file": "fingertips-in-the-night.mp3",
       "stamp": "BASS & VOICE · 3:02",
