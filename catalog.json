@@ -472,6 +472,102 @@
   ],
   "tracks": [
     {
+      "id": "after-the-applause",
+      "file": "after-the-applause.mp3",
+      "stamp": "BALLAD · 3:01",
+      "cover": "after-the-applause.jpg",
+      "coverWidth": 1536,
+      "coverHeight": 864,
+      "coverAlt": {
+        "ja": "あたたかなスポットライトの中でマイクを握る保護担当",
+        "en": "GUARDIAN holding a microphone under a warm spotlight"
+      },
+      "ja": [
+        "拍手のあとの面影",
+        "拍手が止み、客席が空になっても、あの日の笑顔が浮かぶ。あたたかなスポットライトの下で、たった一人に向けて歌い続けるバラード。"
+      ],
+      "en": [
+        "After the Applause",
+        "The applause has died away and the seats are empty, but one smile lingers. A ballad sung to one person under a warm spotlight."
+      ],
+      "lyricsEn": [
+        {
+          "name": "Intro",
+          "lines": [
+            "Only You"
+          ]
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "A shadow in the dazzling light",
+            "sways softly as I spend the night alone.",
+            "Here, where words have failed me,",
+            "I reach for a memory deep inside."
+          ]
+        },
+        {
+          "name": "Pre-Chorus",
+          "lines": [
+            "Here on the stage, now that the murmurs have died away,",
+            "there’s just one thing I know for sure."
+          ]
+        },
+        {
+          "name": "Chorus 1",
+          "lines": [
+            "A warm light wraps around me.",
+            "Behind my eyelids, your face comes into view.",
+            "A melody crosses a sea of silence.",
+            "Only You",
+            "I hope it reaches you alone.",
+            "From here, I’ll go on singing."
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "In the vast room after the applause,",
+            "I thought I heard your voice.",
+            "Somewhere among the empty seats,",
+            "I’m looking for the smile you wore that day."
+          ]
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "Even as time passes and the scenery changes,",
+            "what I feel for you is still here, undimmed.",
+            "Until the spotlight goes out,",
+            "I’ll keep calling out to you."
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "A warm light wraps around me.",
+            "Behind my eyelids, your face comes into view.",
+            "A melody crosses a sea of silence.",
+            "Only You",
+            "I hope it reaches you alone.",
+            "From here, I’ll go on singing."
+          ]
+        },
+        {
+          "name": "Instrumental",
+          "lines": []
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "The light goes out, and silence returns.",
+            "But my heart is still full of you.",
+            "Only You"
+          ]
+        }
+      ]
+    },
+    {
       "id": "tear-through-the-dark",
       "file": "tear-through-the-dark.mp3",
       "stamp": "DARK MODERN HARD ROCK · 3:03",
