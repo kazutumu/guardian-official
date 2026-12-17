@@ -472,6 +472,99 @@
   ],
   "tracks": [
     {
+      "id": "a-light-that-never-fades",
+      "file": "a-light-that-never-fades.mp3",
+      "stamp": "PIANO BALLAD · 3:01",
+      "cover": "a-light-that-never-fades.jpg",
+      "coverWidth": 1536,
+      "coverHeight": 1536,
+      "coverAlt": {
+        "ja": "温かな日差しが入る窓辺に立つ保護担当",
+        "en": "GUARDIAN standing by a window in warm afternoon light"
+      },
+      "ja": [
+        "消えない光",
+        "窓辺のあたたかな日差しと、もう隣にいない人の記憶。ピアノから始まる、明るく切ないバラード。"
+      ],
+      "en": [
+        "A Light That Never Fades",
+        "Warm sunlight at the window brings back someone who is no longer there. A bittersweet piano ballad about carrying that memory into tomorrow."
+      ],
+      "lyricsEn": [
+        {
+          "name": "Intro / Piano",
+          "lines": [
+            "(A quiet opening with piano and soft pads.)"
+          ]
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "The sunlight falling through the window feels warm.",
+            "So why is there still this little ache in my chest?",
+            "Every time I remember your smile, my heart fills with love.",
+            "On this bittersweet afternoon, I can barely hold back tears."
+          ]
+        },
+        {
+          "name": "Chorus 1",
+          "lines": [
+            "That day, you said goodbye with your smile still shining.",
+            "It still burns in my heart, a light that never fades.",
+            "No matter how far apart we are, I’ll keep thinking of you.",
+            "And the future we drew in the sky is still so beautiful."
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "I hum the melody you used to love.",
+            "A gentle breeze stirs my hair.",
+            "I’m still not used to you not being beside me.",
+            "I catch myself looking for that warmth of yours."
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "That day, you said goodbye with your smile still shining.",
+            "It still burns in my heart, a light that never fades.",
+            "No matter how far apart we are, I’ll keep thinking of you.",
+            "And the future we drew in the sky is still so beautiful."
+          ]
+        },
+        {
+          "name": "Guitar Solo",
+          "lines": []
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "Some feelings never fade, no matter how much time goes by.",
+            "I’m proud that our paths crossed.",
+            "I’ll hold all the sorrow close and start walking,",
+            "down this road that leads to tomorrow…"
+          ]
+        },
+        {
+          "name": "Chorus 3",
+          "lines": [
+            "That day, you said goodbye with your smile still shining.",
+            "It still burns in my heart, a light that never fades.",
+            "No matter how far apart we are, I’ll keep thinking of you.",
+            "And the future we drew in the sky is still so beautiful."
+          ]
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "La la la... bright and sad... forever...",
+            "I’ll keep thinking of you… always…"
+          ]
+        }
+      ]
+    },
+    {
       "id": "vow-on-the-cold-floor-reclaim",
       "file": "vow-on-the-cold-floor-reclaim.mp3",
       "stamp": "MODERN HARD ROCK · 3:01",
