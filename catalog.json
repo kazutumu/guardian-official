@@ -472,6 +472,107 @@
   ],
   "tracks": [
     {
+      "id": "vow-on-the-cold-floor-reclaim",
+      "file": "vow-on-the-cold-floor-reclaim.mp3",
+      "stamp": "MODERN HARD ROCK · 3:01",
+      "cover": "vow-on-the-cold-floor-reclaim.jpg",
+      "coverWidth": 1536,
+      "coverHeight": 864,
+      "coverAlt": {
+        "ja": "青い照明が差す無人のステージ。中央にマイクが立つ。",
+        "en": "An empty stage under blue lights, with a microphone at the center"
+      },
+      "ja": [
+        "冷たい床の誓い：奪還の軌跡版",
+        "静かなアカペラから、鼓動が速まるように音が重なっていく。冷たい床から立ち上がり、ステージを奪い返すモダン・ハードロック版。"
+      ],
+      "en": [
+        "Vow on the Cold Floor: Reclaim the Stage",
+        "A lone voice opens the song. The band builds like a quickening heartbeat as GUARDIAN rises from the cold floor to take back the stage in this modern hard rock version."
+      ],
+      "lyricsEn": [
+        {
+          "name": "Intro / A Cappella",
+          "lines": [
+            "I lay on the cold floor",
+            "as broken sounds echoed through the night.",
+            "The dark was my only friend.",
+            "I couldn’t move."
+          ]
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "The silence tightens around my chest.",
+            "I search for a light that’s almost gone.",
+            "The little key I’m clutching",
+            "still holds its heat.",
+            "The moment I take that first step,",
+            "the world begins to change color.",
+            "I’ve made up my mind.",
+            "There’s no doubt left in my eyes."
+          ]
+        },
+        {
+          "name": "Pre-Chorus 1",
+          "lines": [
+            "I feel my heartbeat speeding up.",
+            "I rise on trembling legs.",
+            "I don’t need a word like fate.",
+            "I’ll carve my own way through."
+          ]
+        },
+        {
+          "name": "Chorus 1",
+          "lines": [
+            "Take back this stage, right now!",
+            "A flame no one can put out will roar!",
+            "Rise up from the cold floor!",
+            "Run with your mission in your heart!"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "We slip through a city thick with noise.",
+            "Our voices aren’t dead yet.",
+            "I won’t let go of what binds us.",
+            "This is where it all began."
+          ]
+        },
+        {
+          "name": "Pre-Chorus 2",
+          "lines": [
+            "I’ll break through every limit.",
+            "I looked you in the eye and swore it.",
+            "It’s time to cast off fear and dive",
+            "into the whirl of light."
+          ]
+        },
+        {
+          "name": "Guitar Solo",
+          "lines": []
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "Take back this stage, right now!",
+            "A flame no one can put out will roar!",
+            "Rise up from the cold floor!",
+            "Run with your mission in your heart!"
+          ]
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "We’re never going back to that darkness.",
+            "Our mission",
+            "starts right here."
+          ]
+        }
+      ]
+    },
+    {
       "id": "vow-on-the-cold-floor",
       "file": "vow-on-the-cold-floor.mp3",
       "stamp": "SLOW TEMPO / BASS · 3:00",
