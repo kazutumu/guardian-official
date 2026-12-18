@@ -472,6 +472,127 @@
   ],
   "tracks": [
     {
+      "id": "invisible-stars",
+      "file": "invisible-stars.m4a",
+      "stamp": "MORI RESEARCH LAB THEME SONG",
+      "cover": "invisible-stars.jpg",
+      "coverWidth": 1536,
+      "coverHeight": 864,
+      "coverAlt": {
+        "ja": "窓辺でベースを手にする保護担当。右側に昼の星が浮かぶ",
+        "en": "GUARDIAN holding a bass by the window, with stars shining at the right"
+      },
+      "ja": [
+        "昼の星",
+        "森研究所のテーマソング。午後の光と冷めてゆく珈琲から始まり、静かなピアノと歌声が、見えない星を探す最後のサビへ広がっていく。"
+      ],
+      "en": [
+        "Invisible Stars",
+        "The Mori Research Lab theme song. A quiet piano and a voice, an afternoon of cooling coffee, and a final chorus that looks for stars we can’t see."
+      ],
+      "lyricsEn": [
+        {
+          "name": "Intro · Solo piano",
+          "lines": []
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Afternoon light still rests by the window",
+            "The scent of coffee as it cools",
+            "You laughed and said it was nothing",
+            "But I saw what you had found, too",
+            "",
+            "Small miracles without a name",
+            "Along a road where no one turns to look",
+            "You gathered up the scattered pieces",
+            "And before we knew it, they’d drawn a forest"
+          ]
+        },
+        {
+          "name": "Pre-Chorus",
+          "lines": [
+            "Just because we can’t see something",
+            "Doesn’t mean",
+            "It isn’t there"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "There are stars in the daylight sky",
+            "They’re only hidden in the light",
+            "No one else can see them shine",
+            "But still you look for them today",
+            "",
+            "If the world is in a hurry for answers",
+            "I’ll leave a note in the space between",
+            "So in a day when nothing happens",
+            "Something will remain that won’t fade"
+          ]
+        },
+        {
+          "name": "Instrumental · Cello and melodic bass",
+          "lines": []
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Beyond the screen we’ve closed",
+            "The seasons quietly change their colors",
+            "Even the trees that look the same as yesterday",
+            "Aren’t quite the trees they were yesterday",
+            "",
+            "We spread out an unfinished map",
+            "Without deciding where to go",
+            "I’ll draw branches reaching past our words",
+            "Toward a world we don’t yet know"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "I won’t promise forever",
+            "I don’t know what tomorrow brings",
+            "But this sound was born just now",
+            "And I want to etch it into this moment"
+          ]
+        },
+        {
+          "name": "Instrumental Break",
+          "lines": []
+        },
+        {
+          "name": "Final Chorus",
+          "lines": [
+            "There are stars in the daylight sky!",
+            "A light no one can take away",
+            "In a corner of the world no one noticed",
+            "It burns, quiet and sure",
+            "",
+            "Even if our names don’t last",
+            "Even if no one ever hears it",
+            "That light you found",
+            "I’ll etch it into this song"
+          ]
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "Today again",
+            "Let’s look for stars in daylight",
+            "",
+            "Beyond the forest",
+            "Into what we don’t yet know"
+          ]
+        },
+        {
+          "name": "End · One piano note fading into silence",
+          "lines": []
+        }
+      ]
+    },
+    {
       "id": "night-fuel-ii",
       "file": "night-fuel-ii.m4a",
       "stamp": "MINIMAL FUNK · 3:01",
