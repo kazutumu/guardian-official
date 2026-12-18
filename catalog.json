@@ -472,6 +472,141 @@
   ],
   "tracks": [
     {
+      "id": "invisible-scars",
+      "file": "invisible-scars.m4a",
+      "stamp": "DARK ALTERNATIVE ROCK",
+      "cover": "invisible-scars.jpg",
+      "coverAlt": {
+        "ja": "雨の夜、金網に絡む赤い布と街の灯り",
+        "en": "Torn red fabric on a fence above a city in the rain"
+      },
+      "ja": [
+        "透明な傷跡",
+        "冷たい雨の街を、歪んだベースが突き進む。息つく間もない独白から、痛みさえ自分のものだと叫ぶ最後のサビへ。"
+      ],
+      "en": [
+        "Invisible Scars",
+        "A distorted bass drives through a city in cold rain. A breathless spoken passage snaps into a final chorus that claims the pain as its own."
+      ],
+      "lyricsEn": [
+        {
+          "name": "Intro · Distorted bass and heavy drums",
+          "lines": []
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "The rusted outline of the city",
+            "Is slowly painted over by cold rain",
+            "Shards of words somebody threw away",
+            "Make my chest creak each time I tread on them",
+            "",
+            "In windows lined with nothing but right answers",
+            "I couldn’t see my reflection",
+            "I only ever got better at smiling",
+            "Till I forgot how to cry"
+          ]
+        },
+        {
+          "name": "Pre-Chorus",
+          "lines": [
+            "All these things I cannot touch",
+            "Keep piling up inside my chest",
+            "Only this pain without a name",
+            "Keeps me tethered to myself"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Holding these invisible scars",
+            "I bleed where no one can see",
+            "Beyond the wreckage of this night",
+            "What could possibly be there?",
+            "",
+            "Don’t close the wound with gentle lies",
+            "Don’t hide it behind pretty words",
+            "If this loneliness belongs to me",
+            "Don’t take it from me, not even at the end"
+          ]
+        },
+        {
+          "name": "Instrumental · Bass and guitar",
+          "lines": []
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "At a crossroads in the city that never sleeps",
+            "A shadow with nowhere to go stretches out",
+            "I sell yesterday and buy tomorrow",
+            "And don’t know what to do with the day I have left",
+            "",
+            "It’s not light enough to forget",
+            "And I’m not strong enough to keep remembering",
+            "The words I’ve rewritten over and over",
+            "Stay unsent and let the night rot"
+          ]
+        },
+        {
+          "name": "Breakdown · Rapid spoken word",
+          "lines": [
+            "Hey, how can everyone say so easily that it’ll be okay?",
+            "What did you see, what do you know, what do you think you understand?",
+            "Forget it, move on, give it time, time heals everything.",
+            "If those worn-out words could settle any of this,",
+            "Don’t you think I’d have been gone from here by now?",
+            "",
+            "I hope, I get let down, I doubt, and still I hope again.",
+            "The answer I wanted was never anywhere to be found.",
+            "Do I want to be understood or just left alone?",
+            "I still don’t know, so I smile again today",
+            "And pretend it’s nothing,",
+            "Pretend it’s nothing,",
+            "When all I’m doing is pretending it’s nothing!"
+          ]
+        },
+        {
+          "name": "Guitar and drum fill",
+          "lines": []
+        },
+        {
+          "name": "Final Chorus",
+          "lines": [
+            "Holding these invisible scars!",
+            "I tear the night open with a shredded voice",
+            "That happiness somebody drew for me",
+            "Never fit the shape of who I am",
+            "",
+            "Don’t close the wound with gentle lies",
+            "Don’t hide it behind pretty words",
+            "If this loneliness belongs to me",
+            "Then the pain is mine, too!"
+          ]
+        },
+        {
+          "name": "Instrumental · Distorted bass and guitar solo",
+          "lines": []
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "Who decided morning",
+            "Would save me?",
+            "",
+            "The world is bright again today",
+            "And only my shadow grows deeper"
+          ]
+        },
+        {
+          "name": "End · Abrupt cutoff",
+          "lines": []
+        }
+      ],
+      "coverWidth": 1254,
+      "coverHeight": 1254
+    },
+    {
       "id": "invisible-stars",
       "file": "invisible-stars.m4a",
       "stamp": "MORI RESEARCH LAB THEME SONG",
