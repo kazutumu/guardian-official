@@ -472,6 +472,119 @@
   ],
   "tracks": [
     {
+      "id": "the-madness-we-call-normal",
+      "file": "the-madness-we-call-normal.m4a",
+      "stamp": "DARK ALTERNATIVE ROCK",
+      "cover": "the-madness-we-call-normal.jpg",
+      "coverWidth": 1199,
+      "coverHeight": 1312,
+      "coverAlt": {
+        "ja": "青い雨の街に立つ有刺鉄線の秤と、足元に咲く白いユリ",
+        "en": "Barbed wire wraps a scale above a white lily in a rain-soaked blue city"
+      },
+      "ja": [
+        "正常という名の異常",
+        "歪んだベースの上に、冷たい「おかしいんじゃない？」が割り込む。息つく間もない問いかけから、自分の声を奪わせない最後のサビへ。"
+      ],
+      "en": [
+        "The Madness We Call Normal",
+        "A cold spoken question cuts into a distorted bass riff. The accusations come faster and faster, until the final chorus refuses to be silenced."
+      ],
+      "lyricsEn": [
+        {
+          "name": "Spoken intro",
+          "lines": [
+            "Doesn’t that sound wrong to you?",
+            "The ones who hurt you forget.",
+            "The ones they hurt can’t.",
+            "And who’s always told to forget?",
+            "The ones who got hurt, right?",
+            "You work decent people till they break,",
+            "then the moment they break, it’s their fault?",
+            "Who built that system?",
+            "Who calls it normal?"
+          ]
+        },
+        {
+          "name": "Spoken word",
+          "lines": [
+            "Stay quiet and you’ve agreed.",
+            "Speak up and you’re a problem.",
+            "Keep taking it and they call you brave.",
+            "When you can’t take any more, they call you weak.",
+            "Hey!",
+            "How convenient for you!"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "This madness they call normal",
+            "fills the streets again today.",
+            "They put us on a broken scale",
+            "and tell us what we’re worth.",
+            "Am I the one who’s wrong?",
+            "Or is it this world?",
+            "Don’t use that mouth that has no answers",
+            "to decide my tomorrow!"
+          ]
+        },
+        {
+          "name": "Verse",
+          "lines": [
+            "They line up pretty words",
+            "polished with somebody’s tears.",
+            "Shove it all where no one can see,",
+            "and even grief ceases to exist.",
+            "The fingers that preach justice",
+            "erase somebody else’s voice.",
+            "The world puts on its innocent face",
+            "and laughs again today."
+          ]
+        },
+        {
+          "name": "Breakdown",
+          "lines": [
+            "Not trying hard enough?",
+            "Not committed enough?",
+            "Not grateful enough?",
+            "Before you count all the ways we fall short,",
+            "why don’t you count what you took away?",
+            "You tell us to be kind",
+            "then use up the kind ones first.",
+            "You tell us to be ourselves",
+            "then shut out anyone who’s different.",
+            "Freedom, equality, the future, hope.",
+            "Behind all those words,",
+            "how many people did you leave behind?",
+            "Hey!",
+            "Are you listening?!"
+          ]
+        },
+        {
+          "name": "Final chorus",
+          "lines": [
+            "I can’t swallow any more",
+            "of this madness you call normal.",
+            "Don’t dress up that lie",
+            "and use it to silence me!",
+            "If you say I’m wrong,",
+            "then I’m fine with staying wrong.",
+            "I won’t kill who I am",
+            "just to be your kind of normal!"
+          ]
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "…Doesn’t that sound wrong to you?",
+            "Really.",
+            "Doesn’t that sound wrong to you?"
+          ]
+        }
+      ]
+    },
+    {
       "id": "invisible-scars",
       "file": "invisible-scars.m4a",
       "stamp": "DARK ALTERNATIVE ROCK",
