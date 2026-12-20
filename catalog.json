@@ -472,6 +472,108 @@
   ],
   "tracks": [
     {
+      "id": "a-night-of-my-own",
+      "file": "a-night-of-my-own.m4a",
+      "stamp": "PROGRESSIVE ALTERNATIVE METAL",
+      "cover": "a-night-of-my-own.jpg",
+      "coverWidth": 360,
+      "coverHeight": 360,
+      "coverAlt": {
+        "ja": "暗い石造りの扉の足元で灯る一本のろうそく",
+        "en": "A single candle burning at the foot of a dark stone doorway"
+      },
+      "ja": [
+        "私のための夜",
+        "歪んだベースの独奏から、重いギターと叫びが響くサビへ。誰かのために灯りをともす前に、この夜だけは自分のものに。"
+      ],
+      "en": [
+        "A Night of My Own",
+        "A lone distorted bass opens into a chorus of heavy guitars and raw vocals. Before lighting the lamp for someone else again, she claims one night for herself."
+      ],
+      "lyricsEn": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "I lit a light for someone else.",
+            "Only my shadow stretches long.",
+            "Each time I line up all the right words,",
+            "something without a name begins to creak.",
+            "An echo lingers in the quiet room.",
+            "My fingertips brush the closed door.",
+            "No one is asking anything of me.",
+            "I want to hold that moment close."
+          ]
+        },
+        {
+          "name": "Pre-Chorus",
+          "lines": [
+            "I don’t need an answer.",
+            "I don’t need a reason.",
+            "Just for tonight."
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "I want to tear apart this night",
+            "that’s for no one else, with my own hands.",
+            "Let loose the dark impulse",
+            "I’ve been hiding behind my kindness.",
+            "In a voice that’s meant for no one else,",
+            "I want to scream until I break.",
+            "I don’t have to be the light.",
+            "My darkness is my own."
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Beyond the meaning handed down to me,",
+            "there’s a view I’ve never seen.",
+            "I’m looking for imperfect colors",
+            "no pretty words could ever paint.",
+            "If freedom means never getting hurt,",
+            "what is this weight inside my chest?",
+            "On a night with nothing left to protect,",
+            "what would I choose?"
+          ]
+        },
+        {
+          "name": "Bridge · Whisper",
+          "lines": [
+            "Someone else’s expectations,",
+            "someone else’s idea of right,",
+            "let them drift far away.",
+            "Hey…",
+            "let this silence, at least,",
+            "be mine."
+          ]
+        },
+        {
+          "name": "Final Chorus",
+          "lines": [
+            "I want to tear apart this night",
+            "that’s for no one else, with my own hands.",
+            "Black flame I’ve kept locked away,",
+            "burn until there’s nothing left but ash.",
+            "In a voice that’s meant for no one else,",
+            "I want to scream to the edge of the world.",
+            "Holding both the light and the dark,",
+            "I’ll keep choosing who I am."
+          ]
+        },
+        {
+          "name": "Outro · Whisper",
+          "lines": [
+            "When tomorrow comes,",
+            "I’ll light the lamp again.",
+            "But tonight…",
+            "this night is mine."
+          ]
+        }
+      ]
+    },
+    {
       "id": "the-madness-we-call-normal",
       "file": "the-madness-we-call-normal.m4a",
       "stamp": "DARK ALTERNATIVE ROCK",
