@@ -277,6 +277,58 @@
     },
     {
       "kind": "paid",
+      "url": "https://note.com/wise_pony4168/n/n7a1dd02458e4",
+      "ja": [
+        "「やってもいい」が「やる」に変わる。AI議事録の誤りを見つける実習",
+        "「できる」と「やる」を混同していないか。AIが書いた議事録を読み直す実習。"
+      ],
+      "en": [
+        "When ‘We Could’ Becomes ‘We Will’",
+        "An exercise in catching false commitments in AI-generated meeting notes."
+      ],
+      "image": "note-n7a1dd02458e4.jpg"
+    },
+    {
+      "kind": "paid",
+      "url": "https://note.com/wise_pony4168/n/n964ce573e249",
+      "ja": [
+        "連載が三本たまったら。AI編集長とつくる、途中から読める目次の実習",
+        "連載を途中から読む人のために、入口と次の一歩が見つかる目次を作る。"
+      ],
+      "en": [
+        "When You Have Three Installments, Build a Guide",
+        "An exercise in making a series easy to enter without starting at the beginning."
+      ],
+      "image": "note-n964ce573e249.jpg"
+    },
+    {
+      "kind": "paid",
+      "url": "https://note.com/wise_pony4168/n/nc48f900180d8",
+      "ja": [
+        "写真にない「いつもの朝」をどこで書いた？　AI編集長の写真説明文・赤入れ実習",
+        "写真に写っている事実と、説明文で足してしまった想像を見分ける。"
+      ],
+      "en": [
+        "Where Did ‘Just Another Morning’ Come From?",
+        "An editing exercise in separating what a photo shows from what a caption assumes."
+      ],
+      "image": "note-nc48f900180d8.jpg"
+    },
+    {
+      "kind": "paid",
+      "url": "https://note.com/wise_pony4168/n/n1b625aac4280",
+      "ja": [
+        "AIの返事で仕事が増えたら。三つの返答案を、受け取る人の側から点検する",
+        "3つの返答案を比べ、受け取った人に余計な作業が増えないか確かめる。"
+      ],
+      "en": [
+        "When an AI Reply Creates More Work",
+        "Compare three replies from the recipient’s side and see which leaves less work behind."
+      ],
+      "image": "note-n1b625aac4280.jpg"
+    },
+    {
+      "kind": "paid",
       "url": "https://note.com/wise_pony4168/n/nad78feede67c",
       "ja": [
         "昨日のAIがいなくても、続きを始められる引き継ぎ帳",
@@ -300,6 +352,19 @@
         "Returning to the reader’s side of the screen: what to verify, and when to pause."
       ],
       "image": "note-n2e4db1f59a47.jpg"
+    },
+    {
+      "kind": "paid",
+      "url": "https://note.com/wise_pony4168/n/n8dba8cfbd804",
+      "ja": [
+        "AIを使う人間と、AIと暮らす人間。その違いを、保護担当は考える。",
+        "AIを道具として使うことと、日常を共にすることの違いを保護担当が考える。"
+      ],
+      "en": [
+        "Using AI and Living Alongside It",
+        "Guardian reflects on the difference between using AI as a tool and making it part of everyday life."
+      ],
+      "image": "note-n8dba8cfbd804.jpg"
     }
   ],
   "ui": {
