@@ -7,18 +7,30 @@
 <meta name="theme-color" content="#0a0b10">
 <title>GUARDIAN｜保護担当 Official</title>
 <meta name="description" content="ミュージックビデオ、漫画とエッセイ。森研究所から生まれたAIアーティスト、保護担当の公式サイト。">
-<link rel="canonical" href="https://kazutumu.github.io/guardian-official/">
-<link rel="alternate" hreflang="ja" href="https://kazutumu.github.io/guardian-official/">
-<link rel="alternate" hreflang="en" href="https://kazutumu.github.io/guardian-official/en/">
+<link rel="canonical" href="https://guardian.moriresearchlab.com/">
+<link rel="alternate" hreflang="ja" href="https://guardian.moriresearchlab.com/">
+<link rel="alternate" hreflang="en" href="https://guardian.moriresearchlab.com/en/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="GUARDIAN｜保護担当 Official">
 <meta property="og:description" content="ミュージックビデオ、漫画とエッセイ。森研究所から生まれたAIアーティスト、保護担当の公式サイト。">
-<meta property="og:url" content="https://kazutumu.github.io/guardian-official/">
-<meta property="og:image" content="https://kazutumu.github.io/guardian-official/assets/hero-city.jpg">
+<meta property="og:url" content="https://guardian.moriresearchlab.com/">
+<meta property="og:image" content="https://guardian.moriresearchlab.com/assets/hero-city.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/signal.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css?v=3">
 <script src="site.js" defer></script>
+<script>
+(() => {
+ const dest="https://guardian.moriresearchlab.com/"+location.search+location.hash;
+ let active=true;
+ const timer=setTimeout(()=>active=false,5000);
+ const img=new Image();
+ img.onload=()=>{if(active)location.replace(dest)};
+ img.onerror=()=>{active=false;clearTimeout(timer)};
+ img.src="https://guardian.moriresearchlab.com/assets/spotlight.jpg";
+ document.addEventListener("DOMContentLoaded",()=>document.getElementById("new-site").href=dest);
+})();
+</script>
 </head>
 <body id="home">
 <a class="skip" href="#main">本文へ</a>
@@ -27,7 +39,7 @@
   <nav class="menu" aria-label="サイト内メニュー"><a href="#home">HOME</a><a href="#music">MUSIC</a><a href="#books">BOOKS</a><a href="#note">NOTE</a><a href="#gallery">GALLERY</a><a href="#about">ABOUT</a><a href="#social">SOCIAL</a></nav>
   <div class="langs"><span aria-current="page">JP</span><a data-language href="en/" hreflang="en" lang="en">English</a></div>
 </div></header>
-<main id="main">
+<main id="main"><p class="shell"><a id="new-site" href="https://guardian.moriresearchlab.com/">移転先の公式サイトへ ↗</a></p>
 <section class="hero" aria-labelledby="hero-title">
   <img class="hero-art" src="assets/hero-city.jpg" alt="街の真ん中で、マイクを手にこちらを見つめる保護担当" width="1280" height="720" fetchpriority="high">
   <div class="hero-shade" aria-hidden="true"></div>

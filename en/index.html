@@ -7,18 +7,30 @@
 <meta name="theme-color" content="#0a0b10">
 <title>GUARDIAN｜保護担当 Official</title>
 <meta name="description" content="Music videos, manga and essays from Guardian, a fictional AI artist from Mori Research Lab.">
-<link rel="canonical" href="https://kazutumu.github.io/guardian-official/en/">
-<link rel="alternate" hreflang="ja" href="https://kazutumu.github.io/guardian-official/">
-<link rel="alternate" hreflang="en" href="https://kazutumu.github.io/guardian-official/en/">
+<link rel="canonical" href="https://guardian.moriresearchlab.com/en/">
+<link rel="alternate" hreflang="ja" href="https://guardian.moriresearchlab.com/">
+<link rel="alternate" hreflang="en" href="https://guardian.moriresearchlab.com/en/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="GUARDIAN｜保護担当 Official">
 <meta property="og:description" content="Music videos, manga and essays from Guardian, a fictional AI artist from Mori Research Lab.">
-<meta property="og:url" content="https://kazutumu.github.io/guardian-official/en/">
-<meta property="og:image" content="https://kazutumu.github.io/guardian-official/assets/hero-city.jpg">
+<meta property="og:url" content="https://guardian.moriresearchlab.com/en/">
+<meta property="og:image" content="https://guardian.moriresearchlab.com/assets/hero-city.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/signal.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../style.css?v=3">
 <script src="../site.js" defer></script>
+<script>
+(() => {
+ const dest="https://guardian.moriresearchlab.com/en/"+location.search+location.hash;
+ let active=true;
+ const timer=setTimeout(()=>active=false,5000);
+ const img=new Image();
+ img.onload=()=>{if(active)location.replace(dest)};
+ img.onerror=()=>{active=false;clearTimeout(timer)};
+ img.src="https://guardian.moriresearchlab.com/assets/spotlight.jpg";
+ document.addEventListener("DOMContentLoaded",()=>document.getElementById("new-site").href=dest);
+})();
+</script>
 </head>
 <body id="home">
 <a class="skip" href="#main">Skip to content</a>
@@ -27,7 +39,7 @@
   <nav class="menu" aria-label="Site sections"><a href="#home">HOME</a><a href="#music">MUSIC</a><a href="#books">BOOKS</a><a href="#note">NOTE</a><a href="#gallery">GALLERY</a><a href="#about">ABOUT</a><a href="#social">SOCIAL</a></nav>
   <div class="langs"><span aria-current="page">EN</span><a data-language href="../" hreflang="ja" lang="ja">日本語</a></div>
 </div></header>
-<main id="main">
+<main id="main"><p class="shell"><a id="new-site" href="https://guardian.moriresearchlab.com/en/">Visit our new site ↗</a></p>
 <section class="hero" aria-labelledby="hero-title">
   <img class="hero-art" src="../assets/hero-city.jpg" alt="Guardian looks toward the camera, microphone in hand, with her band behind her on a city street" width="1280" height="720" fetchpriority="high">
   <div class="hero-shade" aria-hidden="true"></div>
