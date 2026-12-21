@@ -212,6 +212,9 @@
       "id": "book-03",
       "number": "03",
       "url": "https://www.amazon.co.jp/dp/B0HVX59ZGV",
+      "noteEditions": {
+        "complete": "https://note.com/wise_pony4168/n/nbabf53f8775c"
+      },
       "ja": [
         "窓を開ける理由",
         "雪の朝、窓を開ける保護担当。冬の研究所で過ごす、何気ない日々を描いた第3巻。"
