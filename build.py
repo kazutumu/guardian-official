@@ -220,7 +220,6 @@ def render(lang):
 {heading('06','SOCIAL',t['social'])}
 <div class="social-links">
   <a class="btn" href="https://x.com/ekunoo">X · @ekunoo <span aria-hidden="true">↗</span></a>
-  <a class="btn" href="https://www.linkedin.com/feed/update/urn:li:activity:7534085893838708736/">{t['li']} <span aria-hidden="true">↗</span></a>
   <a class="btn" href="https://note.com/wise_pony4168">{t['note']} <span aria-hidden="true">↗</span></a>
 </div></div></section>
 </main>
